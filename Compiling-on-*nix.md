@@ -61,21 +61,20 @@ Or, if you would rather build with SDL 1.2, use the following:
 pacman -S --needed sdl sdl_image sdl_mixer libxml2 freetype2 libpng libvorbis libzip
 ```
 ## Fedora and Other RHEL-based Distributions
-First, make sure you have make, automake and gcc installed:
 
 ```sh
 sudo dnf install make automake gcc intltool
 ```
 
-To compile and build Naev you'll need to install the following packages:
+To compile Naev you'll need to install the following packages:
 
 ```sh
-sudo dnf install SDL2-devel SDL2_image-devel SDL2_mixer-devel libxml2-devel \
-  fontconfig-devel libpng12-devel openal-soft-devel libvorbis-devel binutils-devel \
-  libzip-devel gettext-devel mesa-libGLU-devel itstool
+sudo dnf install make automake gcc intltool autoconf-archive SDL2-devel SDL2_image-devel SDL2_mixer-devel \
+  libxml2-devel fontconfig-devel libpng12-devel openal-soft-devel libvorbis-devel \
+  binutils-devel libzip-devel gettext-devel mesa-libGLU-devel itstool
 ```
 
-For running the compiled binary, you'll need the following packages installed:
+For running the compiled binary, make sure you have the following packages installed:
 
 ```sh
 sudo dnf install SDL2 SDL2_mixer SDL2_image mesa-libGLU libxml2 \
