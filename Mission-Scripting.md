@@ -48,13 +48,9 @@ To make an event work, the following is needed:
 
     An active event can end in only one way, and that is when the mission script calls [`evt.finish()`][evt-finish]. This function de-registers the event, removes all event related information and stops executing the mission script. [`evt.finish()`][evt-finish] should be the last command called in any event script.
 
-## Examples
+## Example
 
-There are several annotated example mission scripts available. If you have a copy of the Naev source code ([available on github][naev-github]), you will find these in [`docs/missions/`][docs-missions]. This page lists them as well.
-
-- There is a [template for a mission started by talking with someone in a spaceport bar][bar-template]
-- There is a [mission computer template][computer-template], for missions available through the **`Missions`** tab on planets
-- [A more complete example][complete-template], explaining several aspects of mission scripting, including some pitfalls that should be avoided
+There is an annotated example mission script available. If you have a copy of the Naev source code ([available on github][naev-github]), you will find it as [`docs/missions/mission_template.lua`][bar-template].
 
 ## Ideas to implement
 
@@ -260,10 +256,7 @@ end
 [dat-event]: <https://github.com/naev/naev/blob/master/dat/event.xml> "dat/event.xml on GitHub"
 [evt-finish]: <http://api.naev.org/modules/evt.html#finish> "evt.finish() in the Naev Lua API docs"
 [naev-github]: <https://github.com/naev/naev> "Naev source code hosted at GitHub"
-[doc-missions]: <https://github.com/naev/naev/tree/master/docs/missions> "docs/missions/ folder on GitHub"
-[bar-template]: <https://github.com/naev/naev/blob/master/docs/missions/bar_template.lua> "Template for a mission started in the spaceport bar"
-[computer-template]: <https://github.com/naev/naev/blob/master/docs/missions/computer_template.lua> "Template for a mission available the the mission computer"
-[complete-template]: <https://github.com/naev/naev/blob/master/docs/missions/complete.lua> "A complete example of a mission script"
+[bar-template]: <https://github.com/naev/naev/blob/master/docs/missions/mission_template.lua> "Template for a mission started in the spaceport bar"
 [irc]: <http://webchat.freenode.net/?channels=naev> "#naev on Freenode"
 [discord]: <https://discord.gg/nd2M5BR> "Naev Discord"
 [pilot-add]: <http://api.naev.org/modules/pilot.html#add> "pilot.add() in Naev Lua API docs"
