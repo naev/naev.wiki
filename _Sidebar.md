@@ -32,4 +32,5 @@
 * [[Compiling on Windows]]
 * [[Coding Style]]
 * [[Campaign Structure]]
+* [[Mission Scripting]]
 * [[Mission Ideas]]
