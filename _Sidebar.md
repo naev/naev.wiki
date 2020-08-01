@@ -6,7 +6,6 @@
 
 ### Lore
 
-* [[Universal Synchronized Time]]
 * [[History]]
   * [[The Incident]]
 * [[The Empire]]
@@ -25,6 +24,7 @@
 ### [[Manual]]
 
 * [[Planetary Classes]]
+* [[Universal Synchronized Time]]
 
 ### Development
 
