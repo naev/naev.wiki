@@ -157,14 +157,14 @@ Here is an example showing the difference in usage between the two NPC types:
 
 ```lua
 function create() -- code entry point.
-    misn.setDesc("This is the description text for the NPC")
-    misn.setNPC("Name of the NPC", "none") -- none is for the portrait. Normally you'd use something else.
+    misn.setDesc(_("This is the description text for the NPC"))
+    misn.setNPC(_("Name of the NPC"), "none") -- none is for the portrait. Normally you'd use something else.
 end
 
 function accept() -- Remember, the accept() function automatically gets called when the player approaches the mission NPC.
     misn.accept() -- Normally, you'd give the player the opportunity to decline before doing this.
-    misn.npcAdd("my_function", "My NPC's name 1", "none", "My NPC's description 1", 5) -- Notice how you get to specify the hooked function yourself in this case.
-    misn.npcAdd("my_function", "My NPC's name 2", "none", "My NPC's description 2", 5) -- Notice how you get to add as many NPCs as you like, now that the mission has started.
+    misn.npcAdd("my_function", _("My NPC's name 1"), "none", _("My NPC's description 1"), 5) -- Notice how you get to specify the hooked function yourself in this case.
+    misn.npcAdd("my_function", _("My NPC's name 2"), "none", _("My NPC's description 2"), 5) -- Notice how you get to add as many NPCs as you like, now that the mission has started.
 end
 ```
 
@@ -200,11 +200,11 @@ my_pilot = my_fleet[1]
 
 ### Including code
 
-In Lua, you may import other Lua files with the `require()` function. Doing so will give you access to the code in those Lua files as if you copy-pasted it into your own file. There are some useful, generic functions available in scripts in the [`dat/scripts/`][dat-scripts] directory. The include path is passed as a string, and is relative to the `naev` binary. For example, including the file [`dat/scripts/jumpdist.lua`][jumpdist] would look like:
+In Lua, you may import other Lua files with the `require()` function. Doing so will give you access to the code in those Lua files as if you copy-pasted it into your own file. There are some useful, generic functions available in scripts in the [`dat/scripts/`][dat-scripts] directory. The include path is passed as a string, and is relative to the `naev` binary **or** relative to the /dat/scripts directory. For example, including the file [`dat/scripts/jumpdist.lua`][jumpdist] would look like:
 
 ```lua
 -- include external code
-require "scripts/jumpdist.lua"
+require "jumpdist.lua"
 -- Get a table of all systems at least 2 and at most 3 jumps away from the current system
 my_table = getsysatdistance(system.cur(), 2, 3)
 ```
@@ -237,7 +237,7 @@ Hooks are very useful, but they only allow you to pass a single argument to the 
 
 ```lua
 -- Pass a table with custom named indices
-hook.timer(1000, "my_function", {pilot = my_pilot, text = "Hello!"})
+hook.timer(1000, "my_function", {pilot = my_pilot, text = _("Hello!")})
 
 function my_function(args)
     p = args.pilot -- Get pilot from the table. In this example, this will be my_pilot.
