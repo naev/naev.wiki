@@ -152,11 +152,7 @@ Currently no, however we accept contributions from everyone and actively encoura
 
 
 # Development
-## How can I translate Naev to $FOO language?
-There is currently no NLS nor real translation support. Before being able to properly support and ask for translations the following has to be solved:
+## How can I translate Naev to my language?
+Naev uses Gettext for translation. The translation files are found in the `po` subdirectory.
 
-Naev must be mature. We can not have strings changing all the time making maintaining translations impossible.
-Need unicode rendering support. Currently only ASCII is supported.
-Need a sane mechanism to detect when translations are out of date or not done.
-Need sane tools to help with Lua translations.
-As you can see it is not really recommended. Although nothing is stopping anyone from trying to tackle these problems. The main issue to avoid is increasing maintenance or complexity of mission development. As that can impact the entire project.
+(NOTE: More to be written …)
