@@ -40,6 +40,15 @@ vbo = false
 mipmaps = false
 ```
 
+## My news feed in the bar is messed up.
+
+This is caused by a change to the news feed (#1178). It only affects old saves. To fix it for your save, simply do the following:
+
+1. Open the console with F2.
+2. Type the following: `for i, a in news.get() do a:rm() end`
+
+This will erase your entire news feed and allow it to be repopulated naturally (as if starting a new game).
+
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from here.
 
