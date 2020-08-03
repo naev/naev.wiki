@@ -42,7 +42,7 @@ mipmaps = false
 
 ## My news feed in the bar is messed up.
 
-This is caused by a change to the news feed (#1178). It only affects old saves. To fix it for your save, simply do the following:
+This is caused by a change to the news feed ([#1178](https://github.com/naev/naev/pull/1178)). It only affects old saves. To fix it for your save, simply do the following:
 
 1. Open the console with F2.
 2. Type the following: `for i, a in ipairs( news.get() ) do a:rm() end`
