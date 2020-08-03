@@ -34,7 +34,7 @@ Project Collective was the final Great Project initiated by the Empire, designed
 
 # The Hypergate
 
-By UST standard cycle 572, the Emperor was growing impatient. The Great Projects were not shaping up quite as well as the Emperor had hoped, and while most could not see it, the Empire's grasp on its control of the galaxy was slipping.
+By UST 572, the Emperor was growing impatient. The Great Projects were not shaping up quite as well as the Emperor had hoped, and while most could not see it, the Empire's grasp on its control of the galaxy was slipping.
 
 Hypergates, then, turned out to be a very fortunate discovery for the Empire. Imperial research scientists found that special gates could be designed to slip into a different reality phase, allowing ships to teleport between special gates, which the Emperor decided to call "hypergates", instantaneously. The discovery would revolutionize travel; interstellar trips would be cut down substantially, and the new hypergate technology could even possibly be used to expand further than humanity had ever dreamed. More importantly, though, the Empire would control this technology and use it to assert its dominance on the galaxy once again.
 
@@ -46,7 +46,7 @@ Little did the Empire know, however, that [[House Proteron]] was aware of the pr
 
 House Proteron knew that gathering intelligence would be essential if they were to overthrow the Empire and take control of the galaxy for itself. So the Proteron planted several spies in the ranks of the Empire, including one within the upper ranks trusted with the hypergate project, giving them full access to the results of the Empire's research. The Proteron were also able to do their own independent research and build their own secret hypergate.
 
-In Standard Cycle 593, House Proteron came up with a plan: with the help of their spy, they would hack the system of the Sol hypergate. They would then move into the Sol system, the heart of the Empire, using their own hypergate, overwhelming the Empire in an instant shockwave of military might. The Empire would be crushed instantly and the Proteron would assume full control of the galaxy, claiming their rightful spot.
+On UST 593, House Proteron came up with a plan: with the help of their spy, they would hack the system of the Sol hypergate. They would then move into the Sol system, the heart of the Empire, using their own hypergate, overwhelming the Empire in an instant shockwave of military might. The Empire would be crushed instantly and the Proteron would assume full control of the galaxy, claiming their rightful spot.
 
 But then something went wrong.
 
