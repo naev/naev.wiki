@@ -11,11 +11,18 @@ You are most likely missing the ndata and only have the binary. Try downloading 
 | Linux	| ~/.local/share/naev/ will usually work. |
 
 ## The game does nothing when I try to run it!
+
 If you are running on Linux, you may be missing some dependencies. You can find the list of dependencies on the Compiling Nix page. On Linux, you can run your distribution's package manager (e.g. Synaptic on Ubuntu, and apt-get from the command line of any Debian-derived distributions).
 
 If problems persist and you're on Linux or Mac OS X, start Naev from a terminal and open a new bug report, including Naev's output.
 
 On Windows, please do the same, but attach the files "stdout.txt" and "stderr.txt", which can be found in the directory where you installed Naev, commonly C:\Program Files\Naev.
+
+## I see a warning message and can’t run Naev on MacOS!
+
+As Naev is not digitally signed, or on the Mac App Store you will receive this error.
+
+Please refer to the following [Apple Support Article (HT202491)](https://support.apple.com/en-ca/HT202491) to allow you to run Naev.
 
 ## I get an undefined symbol error! (Linux)
 
