@@ -30,6 +30,7 @@
 
 * [[Compiling on *nix]]
 * [[Compiling on Windows]]
+* [[CI and Releases]]
 * [[Coding Style]]
 * [[Campaign Structure]]
 * [[Mission Scripting]]
