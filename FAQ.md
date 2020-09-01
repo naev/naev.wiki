@@ -13,7 +13,7 @@ Place it into the same directory as your Naev binary and start the game again. T
 | Linux	| `~/.local/share/naev/` will usually work. |
 
 ## I want to live on the bleeding edge!
-Whoa there, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page.
+Well.. that's more of a statement than a question but, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page.
 
 Running on Steam? try the nightly branch. This is accessible in the Properties dialog. Navigate to the "BETAS" tab, and select "nightly - Nightly Builds" from the dropdown.
 
