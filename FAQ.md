@@ -2,25 +2,34 @@
 
 ## I just installed the game and tried running it and it exits right away or says "INSERT NDATA"!
 
-You are most likely missing the ndata and only have the binary. Try downloading the ndata related to your version from the downloads page. Place it into the same directory as your Naev binary and start the game again. The following table is accurate for our official builds.
+You are most likely missing the ndata and only have the binary. Try downloading the ndata related to your version from the [releases](https://github.com/naev/naev/releases) page. 
+
+Place it into the same directory as your Naev binary and start the game again. The following table is accurate for our official builds.
 
 | OS | Location for ndata |
 | --- | --- |
-| Windows | C:\Progam Files\Naev\ or C:\Program Files (x86)\Naev\ |
-| Mac OS X | naev.app/Contents/Resources/ |
-| Linux	| ~/.local/share/naev/ will usually work. |
+| Windows | `C:\Program Files\Naev\` or `C:\Program Files (x86)\Naev\` |
+| macOS | `naev.app/Contents/Resources/` |
+| Linux	| `~/.local/share/naev/` will usually work. |
+
+## I want to live on the bleeding edge!
+Whoa there, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page.
+
+Running on Steam? try the nightly branch. This is accessible in the Properties dialog. Navigate to the "BETAS" tab, and select "nightly - Nightly Builds" from the dropdown.
 
 ## The game does nothing when I try to run it!
 
-If you are running on Linux, you may be missing some dependencies. You can find the list of dependencies on the Compiling Nix page. On Linux, you can run your distribution's package manager (e.g. Synaptic on Ubuntu, and apt-get from the command line of any Debian-derived distributions).
+If you are running on Linux, you may be missing some dependencies. You can find the list of dependencies on the [Compiling on *nix](https://github.com/naev/naev/wiki/Compiling-on-%2Anix) page. On Linux, you can run your distribution's package manager (e.g. Synaptic on Ubuntu, and apt-get from the command line of any Debian-derived distributions).
 
-If problems persist and you're on Linux or Mac OS X, start Naev from a terminal and open a new bug report, including Naev's output.
+If you're running on Linux through Steam, try running Naev using the Steam Linux Runtime. This is accessible in the Properties dialog. Check "Force the use of a specific Steam Play compatibility tool", and select "Steam Linux Runtime" from the dropdown.
+
+If problems persist and you're on Linux or MacOS, start Naev from a terminal and open a new bug report, including Naev's output.
 
 On Windows, please do the same, but attach the files "stdout.txt" and "stderr.txt", which can be found in the directory where you installed Naev, commonly C:\Program Files\Naev.
 
 ## I see a warning message and can’t run Naev on MacOS!
 
-As Naev is not digitally signed, or on the Mac App Store you will receive this error.
+As Naev is not digitally signed and notarized, or on the Mac App Store you will receive this error.
 
 Please refer to the following [Apple Support Article (HT202491)](https://support.apple.com/en-ca/HT202491) to allow you to run Naev.
 
@@ -34,9 +43,9 @@ Gentoo, Arch Linux, Debian Testing (Squeeze) as well as Ubuntu 10.04 Lucid Lynx 
 
 If your version of libvorbis is outdated, you can either manually upgrade your packages or use a statically-linked binary.
 
-If you're attempting to compile Naev and get this error, see the compiling section of the README.
+If you're attempting to compile Naev and get this error, refer to [Compiling on *nix](https://github.com/naev/naev/wiki/Compiling-on-*nix).
 
-For more specific help installing Naev on your system, please ask your question on IRC, the mailing list, or the forum.
+For more specific help installing Naev on your system, please ask your question on [Discord](https://discord.gg/nd2M5BR) or the [Steam Community](https://steamcommunity.com/app/598530/discussions/) discussions forum.
 
 ## I can't see my ship / the menu looks broken / I get a weird crash immediately on launch
 
@@ -86,7 +95,7 @@ Alternately you can grab the source tarball from the download section. It's pure
 | OS |Path | Notes |
 | --- | --- | --- |
 | Windows | %APPDATA%\naev\ | |
-| Mac OS X | ~/Library/Application Data/naev/ | Prior to 0.6.0, OS X used the Linux path. |
+| macOS | ~/Library/Application Data/naev/ | Prior to 0.6.0, OS X used the Linux path. |
 | Linux | ~/.local/share/naev/ | |
 
 Saves and screenshots can be found in the saves and screenshots directories, respectively.
@@ -96,7 +105,7 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 | OS | Path | Notes |
 | --- | --- | --- |
 | Windows | %APPDATA%\naev\conf.lua | |
-| Mac OS X | ~/Library/Application Data/naev/conf.lua | Prior to 0.6.0, OS X used the Linux path. |
+| macOS | ~/Library/Application Data/naev/conf.lua | Prior to 0.6.0, OS X used the Linux path. |
 | Linux | ~/.config/naev/conf.lua | |
 
 
@@ -109,7 +118,7 @@ As of 0.4.0 the keybindings window within the game is able to reassign keys in a
 
 While still useful, the below information is no longer necessary for most players:
 
-Linux and Mac OS X users can edit the file at ~/.config/naev/conf.lua (or %APPDATA%\naev\conf.lua on Windows). At the bottom of the file, you can find the keybindings. Each line will look something like this:
+Linux users can edit the file at `~/.config/naev/conf.lua`, macOS users can edit the file at `~/Library/Application Data/naev/conf.lua` and Windows users can ed it the file at `%APPDATA%\naev\conf.lua`. At the bottom of the file, you can find the keybindings. Each line will look something like this:
 
 ```
 --accel          = { type = "keyboard", key = "up", mod = "any" }
@@ -128,7 +137,7 @@ With recent versions of Naev, it's possible to set this in-game. Enter the Optio
 
 While still useful, the below information is no longer necessary for most players:
 
-Full screen mode, like all user configuration, is determined by the file at ~/.config/naev/conf.lua on Linux or Mac OS X or %APPDATA%\naev\conf.lua on Windows. To enable full screen mode, when Naev is configured to run in a window edit the line in the config file that reads
+Full screen mode, like all user configuration, is determined by the file at ~/.config/naev/conf.lua on Linux or macOS or %APPDATA%\naev\conf.lua on Windows. To enable full screen mode, when Naev is configured to run in a window edit the line in the config file that reads
 
 ```
 fullscreen = 0
@@ -161,7 +170,7 @@ player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
 player.pilot():setInvincible(false) -- Makes you vulnerable again.
 ```
 
-For (much) more, see the full Lua API documentation.
+For (much) more, see the full [Lua API](http://api.naev.org/) documentation.
 
 ## Are there any mods?
 Currently no, however we accept contributions from everyone and actively encourage everyone to help out with Naev. In the long run we do plan to have some sort of mod system to allow much more flexibility, but at the moment if you want to add user content you have to modify the ndata or create a new ndata.
