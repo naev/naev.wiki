@@ -3,7 +3,7 @@ This is a short guide on how to set up a compiling environment on Windows, and u
 
 ## Setting up your compiling environment
 * Go to the [MSYS2 download page](https://www.msys2.org/) and download the installer. Run this installer and install to the default location.
-* When the installation is complete, start the msys2 shell. You can do this via the start menu, or by running `msys2.exe` in your MSYS2 installation directory.
+* When the installation is complete; follow the instructions on the MSYS2 site, then start the msys2 shell. You can do this via the start menu, or by running `msys2.exe` in your MSYS2 installation directory.
 * When the command prompt comes up for the first time, you need to install the required packages to build Naev. Simply paste the following into your command prompt (via the right mouse button) and hit enter.
 
 To build a **32bit** binary, install the following:
