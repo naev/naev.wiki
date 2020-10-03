@@ -46,7 +46,7 @@ emerge media-libs/libsdl media-libs/sdl-image media-libs/sdl-mixer virtual/openg
 First make sure you have autotools and pkg-config installed:
 
 ```sh
-pacman -S --needed automake autoconf pkg-config
+pacman -S --needed automake autoconf autoconf-archive pkg-config
 ```
 
 Then, install the dependencies:
