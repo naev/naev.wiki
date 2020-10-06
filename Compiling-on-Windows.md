@@ -8,22 +8,19 @@ This is a short guide on how to set up a compiling environment on Windows, and u
 
 To build a **32bit** binary, install the following:
 ```bash
-pacman -S mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_mixer \
+pacman -S mingw-w64-i686-toolchain mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_mixer 
 mingw-w64-i686-SDL2_image mingw-w64-i686-libxml2 mingw-w64-i686-libpng \
-mingw-w64-i686-openal mingw-w64-i686-libvorbis mingw-w64-i686-binutils \
-mingw-w64-i686-freetype mingw-w64-i686-libzip mingw-w64-i686-libxml2 mingw-w64-i686-nsis\
-mingw-w64-i686-fontconfig mingw-w64-i686-luajit autoconf autoconf-archive \
-automake-wrapper git python2 python3-pip pkgconfig make tar intltool itstool libxml2
+mingw-w64-i686-openal mingw-w64-i686-libvorbis mingw-w64-i686-fontconfig \
+mingw-w64-i686-freetype mingw-w64-i686-luajit mingw-w64-i686-nsisautoconf \
+autoconf-archive automake automake-wrapper git intltool itstool python3-pip zip
 ```
 To build a **64bit** binary, install the following:
 ```bash
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_mixer \
-mingw-w64-x86_64-SDL2_mixer mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libpng \
-mingw-w64-x86_64-openal mingw-w64-x86_64-libvorbis mingw-w64-x86_64-binutils \
-mingw-w64-x86_64-freetype mingw-w64-x86_64-libzip mingw-w64-x86_64-fontconfig \
-mingw-w64-x86_64-luajit mingw-w64-x86_64-libxml2 mingw-w64-x86_64-nsis autoconf \
-autoconf-archive automake-wrapper git python2 python3-pip pkgconfig make tar intltool \
-itstool libxml2
+pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_mixer 
+mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libpng \
+mingw-w64-x86_64-openal mingw-w64-x86_64-libvorbis mingw-w64-x86_64-fontconfig \
+mingw-w64-x86_64-freetype mingw-w64-x86_64-luajit mingw-w64-i686-nsisautoconf \
+autoconf-archive automake automake-wrapper git intltool itstool python3-pip zip
 ```
 When asked to proceed with the installation, press y and hit enter.
 
@@ -56,7 +53,7 @@ First run:
 ```bash
 ./autogen.sh
 ```
-Note: You should only need to do this once. And if you are using a source tarball and not using git, you do not need to run autogen.sh
+**Note:** You should only need to do this once. And if you are using a source tarball and not using git, you do not need to run autogen.sh
 
 ### Step 3:
 
@@ -69,19 +66,20 @@ When ready, just run:
 Followed by
 
 ```bash
-make
+make -j$(nproc --all)
 ```
 
 If everything went without any errors, the compiled executable should be automatically copied to your Naev directory. If you can't find it, however, it may be in the src subdirectory. You are now ready to play!
 
+**Tip:** If you have a multi-core CPU, you may tell make to use multiple jobs at the same time by specifying the `-j$(nproc --all)` parameter, this will compile Naev with the maximum amount of CPU threads you have available.
+
+**Note:** If you do not have itstool installed, xgettext will be used. This currently does not work on windows so use of itstool is required.
 ### Building the release installer and zip:
 
-From the repo folder, run the following. an NSIS installer, and a zip with all the DLLS required to play outside of MSYS2 will be generated.
+From the root of the cloned repo folder run the following; An NSIS installer and a zip with all the DLLS required to play outside of MSYS2 will be generated.
 
 ```bash
 ./extras/windows/packageWindows.sh
 ```
 
-**Tip:** If you have a multi-core CPU, you may tell make to use multiple jobs at the same time by specifying the `-j$(nproc --all)` parameter, this will compile Naev with the maximum amount of CPU threads you have available.
-
-**Note:** If you start Naev from anywhere other than the MSYS command prompt, the game may complain about missing DLL files. You have these files, they are in your MSYS installation directory, under mingw32\bin or mingw64\bin, depending on which you used to compile. Simply copy all the DLLs the game asks for to the Naev directory, and you're good to go.
+**Note:** If you start Naev from anywhere other than the MSYS command prompt, the game may complain about missing DLL files. You can run the above script and a zipped folder with all the needed DLLs will be generated
