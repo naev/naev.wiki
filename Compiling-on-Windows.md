@@ -11,7 +11,7 @@ To build a **32bit** binary, install the following:
 pacman -S mingw-w64-i686-toolchain mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_mixer 
 mingw-w64-i686-SDL2_image mingw-w64-i686-libxml2 mingw-w64-i686-libpng \
 mingw-w64-i686-openal mingw-w64-i686-libvorbis mingw-w64-i686-fontconfig \
-mingw-w64-i686-freetype mingw-w64-i686-luajit mingw-w64-i686-nsisautoconf \
+mingw-w64-i686-freetype mingw-w64-i686-luajit mingw-w64-i686-nsis autoconf \
 autoconf-archive automake automake-wrapper git intltool itstool python3-pip zip
 ```
 To build a **64bit** binary, install the following:
@@ -19,7 +19,7 @@ To build a **64bit** binary, install the following:
 pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_mixer 
 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libpng \
 mingw-w64-x86_64-openal mingw-w64-x86_64-libvorbis mingw-w64-x86_64-fontconfig \
-mingw-w64-x86_64-freetype mingw-w64-x86_64-luajit mingw-w64-i686-nsisautoconf \
+mingw-w64-x86_64-freetype mingw-w64-x86_64-luajit mingw-w64-i686-nsis autoconf \
 autoconf-archive automake automake-wrapper git intltool itstool python3-pip zip
 ```
 When asked to proceed with the installation, press y and hit enter.
