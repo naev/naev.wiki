@@ -1,9 +1,8 @@
 This is a short guide on how to set up a compiling environment on Windows, and using it to compile Naev.
-Refer to [https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42](a recent version of this page) for info about older workflows to be retired after Naev 0.8.0 (autotools builds, 32-bit builds).
-
+[Refer to a recent version of this page](https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42) for info about older workflows to be retired after Naev 0.8.0 (autotools builds, 32-bit builds).
 ## Setting up your compiling environment
 ### Windows 
-* Go to the [MSYS2 download page](https://www.msys2.org/) and download the installer. Run this installer and install to the default location.
+* Go to the [https://www.msys2.org/](MSYS2 download page] and download the installer. Run this installer and install to the default location.
 * When the installation is complete; follow the instructions on the MSYS2 site, then start the msys2 shell. You can do this via the start menu, or by running `msys2.exe` in your MSYS2 installation directory.
 * When the command prompt comes up for the first time, you need to install the required packages to build Naev. Simply paste the following into your command prompt (via the right mouse button) and hit enter.
 
@@ -28,7 +27,7 @@ yay -S mingw-w64-gcc mingw-w64-pkg-config wine-x64 mingw-w64-openblas-lapack min
 # Manually build mingw-w64-gmp from AUR, after correcting the dependency on wine.
 yay -S mingw-w64-freetype2-bootstrap mingw-w64-gettext mingw-w64-libpng mingw-w64-libxml2 mingw-w64-openal mingw-w64-sdl2_mixer mingw-w64-suitesparse                                                        
 ```
-You will also need a [https://mesonbuild.com/Cross-compilation.html](cross file) for the Meson build.
+You will also need a [cross file](https://mesonbuild.com/Cross-compilation.html) for the Meson build.
 This setup could look like
 ```bash
 curl -O --output-dir ~/.local/share/meson/cross/ https://raw.githubusercontent.com/mesonbuild/meson/master/cross/linux-mingw-w64-64bit.txt
@@ -36,7 +35,7 @@ $EDITOR ~/.local/share/meson/cross/linux-mingw-w64-64bit.txt
 ```
 (and update it to match the installed paths, e.g. "sys_root = '/'".)
 
-**Note:** As of 2020-11-09, support for cross-builds is only complete on the [ProjectSynchro/ci_changes](https://github.com/ProjectSynchro/naev/tree/ci_changes) branch.
+**Note:** As of 2020-11-09, support for cross-builds is only complete on the [https://github.com/ProjectSynchro/naev/tree/ci_changes](ProjectSynchro/ci_changes) branch.
 
 ## Building
 Begin by starting either environment via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
