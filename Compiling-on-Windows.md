@@ -35,7 +35,7 @@ $EDITOR ~/.local/share/meson/cross/linux-mingw-w64-64bit.txt
 ```
 (and update it to match the installed paths, e.g. "sys_root = '/'".)
 
-**Note:** As of 2020-11-09, support for cross-builds is only complete on the [https://github.com/ProjectSynchro/naev/tree/ci_changes](ProjectSynchro/ci_changes) branch.
+**Note:** As of 2020-11-09, support for cross-builds is only complete on the [ProjectSynchro/ci_changes](https://github.com/ProjectSynchro/naev/tree/ci_changes) branch.
 
 ## Building
 Begin by starting either environment via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
