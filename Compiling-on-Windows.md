@@ -1,5 +1,7 @@
 This is a short guide on how to set up a compiling environment on Windows, and using it to compile Naev.
-[Refer to a recent version of this page](https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42) for info about older workflows to be retired after Naev 0.8.0 (autotools builds, 32-bit builds).
+[Refer to a recent version of this page](https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42) for info about older workflows to be retired after Naev 0.8.0 (GNU Autotools builds, 32-bit builds).
+**Note:** The GNU Autotools build process can also support a cross-compile destined for Windows. Simply pass `--host=x86_64-w64-mingw32` to `./configure` and proceed from there.
+
 ## Setting up your compiling environment
 ### Windows 
 * Go to the [MSYS2 download page](https://www.msys2.org/) and download the installer. Run this installer and install to the default location.
@@ -35,7 +37,7 @@ $EDITOR ~/.local/share/meson/cross/linux-mingw-w64-64bit.txt
 ```
 (and update it to match the installed paths, e.g. "sys_root = '/'".)
 
-**Note:** As of 2020-11-09, support for cross-builds is only complete on the [ProjectSynchro/ci_changes](https://github.com/ProjectSynchro/naev/tree/ci_changes) branch.
+**Note:** As of 2020-11-10, support for cross-builds is only complete on the [ProjectSynchro/ci_changes](https://github.com/ProjectSynchro/naev/tree/ci_changes) branch.
 
 ## Building
 Begin by starting either environment via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
