@@ -247,7 +247,7 @@ end
 ```
 
 [lua]: <https://www.lua.org/manual/5.1/> "Lua 5.1 Manual"
-[lua-api]: <http://api.naev.org/> "Naev Lua API"
+[lua-api]: <https://naev.org/api> "Naev Lua API"
 [dat-missions]: <https://github.com/naev/naev/tree/master/dat/missions> "dat/missions/ on GitHub"
 [dat-events]: <https://github.com/naev/naev/tree/master/dat/events> "dat/events/ on GitHub"
 [dat-mission]: <https://github.com/naev/naev/blob/master/dat/mission.xml> "dat/mission.xml on GitHub"
