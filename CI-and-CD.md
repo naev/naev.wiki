@@ -23,7 +23,7 @@ These runners will install the needed build dependencies and attempt to compile 
 
 Linux builds are run in Ubuntu, Windows builds are run in a MINGW64 environment via [MSYS2](https://www.msys2.org/), and on macOS via [Homebrew](https://brew.sh/)
 
-After Naev compiles successfully; and the trigger was a push to the Naev repository the Lua Documentation in `docs/lua` is generated on the Lua Documentation runner. This is done via `make -C docs`. Assuming this is generated successfully; the SSH key required to upload the outputs via rsync is installed, and the outputs are uploaded to https://naev.org/api.
+After Naev compiles successfully and the trigger was a push to the Naev repository; the Lua Documentation in `docs/lua` is generated on the Lua Documentation runner. This is done via `make -C docs`. Assuming this is generated successfully; the SSH key required to upload the outputs via rsync is installed, and the outputs are uploaded to https://naev.org/api.
 
 ## Build Artefacts and Build Health
 
