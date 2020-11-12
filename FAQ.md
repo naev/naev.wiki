@@ -170,7 +170,7 @@ player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
 player.pilot():setInvincible(false) -- Makes you vulnerable again.
 ```
 
-For (much) more, see the full [Lua API](http://api.naev.org/) documentation.
+For (much) more, see the full [Lua API][lua-api] documentation.
 
 ## Are there any mods?
 Currently no, however we accept contributions from everyone and actively encourage everyone to help out with Naev. In the long run we do plan to have some sort of mod system to allow much more flexibility, but at the moment if you want to add user content you have to modify the ndata or create a new ndata.
@@ -181,3 +181,5 @@ Currently no, however we accept contributions from everyone and actively encoura
 Naev uses Gettext for translation. The translation files are found in the `po` subdirectory.
 
 (NOTE: More to be written …)
+
+[lua-api]: <https://naev.org/api> "Naev Lua API"
