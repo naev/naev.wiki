@@ -37,7 +37,8 @@ A general serving in the Earth Federation called Duram Daedris devised a cunning
 After his military victory, Daedris took political control in a military coup. The Earth Federation was re-branded the Empire, and Daedris proclaimed himself Emperor over all human space, ruling over the Galaxy from his throne on Earth. For cycles, order was kept with an iron fist, while at the same time trade was brought back to pre-war capacity. Eventually, the colonies accepted that to live under Imperial rule was better than to die in autonomy.
 
 The vertical chain of command installed by the Empire proved to work better than the democratic ideals of the old Federation. A period of extended peace and prosperity began, which would later be referred to as the Imperial Golden Age. The wounds left by the Faction Wars slowly healed over time, and eventually humanity began to expand anew in an ambitious Third Growth.
-Decline of the Empire
+
+# Decline of the Empire
 
 Though the Empire was the greatest and most stable political system in all of human history, it did not prove strong enough to stand the test of time. Little by little, as the Empire grew and its Emperors made ill-advised decisions, dissent crept into the minds of the Imperial citizens. Piracy once again started rearing its ugly head, and some worlds started growing restless. Historians are still debating what ended the Imperial Golden Age, but all agree that by the time the working class rose in what became known as the Dvaered Revolts, it was well and truly over.
 
