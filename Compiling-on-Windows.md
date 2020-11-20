@@ -37,8 +37,6 @@ $EDITOR ~/.local/share/meson/cross/linux-mingw-w64-64bit.txt
 ```
 (and update it to match the installed paths, e.g. "sys_root = '/'".)
 
-**Note:** As of 2020-11-10, support for cross-builds is only complete on the [ProjectSynchro/ci_changes](https://github.com/ProjectSynchro/naev/tree/ci_changes) branch.
-
 ## Building
 Begin by starting either environment via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
 
@@ -88,10 +86,14 @@ If everything went without any errors, you should have a naev.exe in the current
 **Note:** If you do not have itstool installed, xgettext will be used. This currently does not work on windows so use of itstool is required.
 ### Building the release installer and zip:
 
-From the root of the cloned repo folder run the following; An NSIS installer and a zip with all the DLLS required to play outside of MSYS2 will be generated.
+From the root of the cloned repo folder run the following: 
 
 ```bash
+git submodule update --init --recursive
 ./extras/windows/packageWindows.sh
 ```
+An NSIS installer and a zip with all the DLLS required to play outside of MSYS2 will be generated.
+
+**Note:** When running ./extras/windows/packageWindows.sh, you will need to run the git submodule command, as this downloads the script used to collect DLLs.
 
 **Note:** If you start Naev from anywhere other than the MSYS command prompt, the game may complain about missing DLL files. You can run the above script and a zipped folder with all the needed DLLs will be generated
