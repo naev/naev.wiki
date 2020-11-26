@@ -91,6 +91,30 @@ The source is hosted on GitHub. You can view the source online, or download nigh
 
 Alternately you can grab the source tarball from the download section. It's purely code, however: It doesn't include any of the media included in ndata. See the Simple Development Guide for instructions on acquiring the unpacked contents of the ndata.
 
+## Launch Options
+
+These are all known launch options for Naev when run from the commandline:
+
+| Launch Option      | Description of Usage                                                 |
+|--------------------|----------------------------------------------------------------------|
+| -f, --fullscreen   | activate fullscreen                                                  |
+| -F n, --fps n      | limit frames per second to n                                         |
+| -V, --vsync        | enable vsync                                                         |
+| -W n               | set width to n                                                       |
+| -H n               | set height to n                                                      |
+| -j n, --joystick n | use joystick n                                                       |
+| -J s, --Joystick s | use joystick whose name contains s                                   |
+| -M, --mute         | disables sound                                                       |
+| -S, --sound        | forces sound                                                         |
+| -m f, --mvol f     | sets the music volume to f                                           |
+| -s f, --svol f     | sets the sound volume to f                                           |
+| -G, --generate     | regenerates the nebula (slow)                                        |
+| -d, --datapath     | specifies a custom path for all user data (saves, screenshots, etc.) |
+| -X, --scale        | defines the scale factor                                             |
+| -h, --help         | display this message and exit                                        |
+| -v, --version      | print the version and exit                                           |
+
+
 ## Where are saves and screenshots stored?
 
 | OS |Path | Notes |
