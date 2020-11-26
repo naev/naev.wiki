@@ -67,6 +67,7 @@ This will erase your entire news feed and allow it to be repopulated naturally (
 
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from here.
+If you're running through Steam, It will be installed for you.
 
 ## When I accelerate or fire certain weapons, Naev crashes. (Windows)
 The software implementation of OpenGL on Windows supports multi-texturing incorrectly, and when interpolation starts, Naev will crash.
