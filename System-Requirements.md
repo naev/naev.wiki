@@ -35,4 +35,4 @@ The Naev dependencies are meant to be quite common on most systems. They are:
 * binutils
 * libzip
 
-For distribution-specific package names, see [[Compiling Nix]].
+For distribution-specific package names, see [[Compiling on *nix]].
