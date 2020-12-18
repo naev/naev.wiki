@@ -28,6 +28,7 @@
 
 ### Development
 
+* [[History of Naev]]
 * [[Compiling on *nix]]
 * [[Compiling on Windows]]
 * [[Debugging]]
