@@ -12,4 +12,4 @@ Around 2013, due to the devteam getting busy with real-life, development slowed 
 
 ## Recent Times
 
-As bobbens his personal life settled and his work began to calm down, a flux of new contributors helped accelerate the development once more, leading to the release of 0.8.0. However, given how ambitious Naev is, and the fact that although the engine has come far along, the storyline and missions are still very very pre-alpha, we still have another 20-30 years of development ahead of us.
+As bobbens' personal life settled and he came back to more active development, a flux of new contributors helped accelerate the development once more, leading to the release of 0.8.0. However, given how ambitious Naev is, and the fact that although the engine has come far along, the storyline and missions are still very very pre-alpha, we still have another 20-30 years of development ahead of us.
