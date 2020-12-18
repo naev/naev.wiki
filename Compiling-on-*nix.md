@@ -72,47 +72,42 @@ sudo dnf install SDL2 SDL2_image mesa-libGLU libxml2 \
 ## Compiling
 First, clone the Git repository.
 
-If using Git, create the configuration scripts with:
+If using Git, create the build directory with:
 
 ```sh
-./autogen.sh
+meson build
 ```
 
-Now you get to configure Naev. Usually the defaults should be adequate so run:
+Move into the build directory with:
 
 ```sh
-./configure
+cd build
 ```
 
 And proceed to compile with:
 
 ```sh
-make
+meson compile
 ```
 
 If all went well you should see something like:
 
 ```
-$ make
-Making all in lib
-Making all in csparse
-  CC    cs_add.o
-  CC    cs_amd.o
-  ...
-  CC    naev
-Making all in utils
-Making all in pack
-  CC    main.o
-  CC    md5.o
-  CC    pack.o
-  CC    pack
-$
+$ meson compile
+Found runner: ['/usr/bin/ninja']
+ninja: Entering directory `.'
+[21/196] Generating gen-desktop-entry with a custom command
+Creating new desktop-entry file 'org.naev.naev.desktop' using data from 'org.naev.naev.metainfo.xml'
+[40/196] Generating ldoc with a custom command
+reading configuration from ../docs/lua/config.ld
+output written to /tmp/naev/build/docs/lua
+[196/196] Linking target naev
 ```
 
 Indicating the binary was built. Now you can run naev with:
 
 ```sh
-./naev
+./naev.sh
 ```
 
 Enjoy!
