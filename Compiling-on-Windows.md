@@ -10,11 +10,10 @@ This is a short guide on how to set up a compiling environment on Windows, and u
 
 To build, install the following:
 ```bash
-pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_mixer \
-mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libpng \
-mingw-w64-x86_64-openal mingw-w64-x86_64-libvorbis mingw-w64-x86_64-fontconfig \
-mingw-w64-x86_64-freetype mingw-w64-x86_64-luajit mingw-w64-x86_64-nsis autoconf \
-autoconf-archive automake automake-wrapper git intltool itstool python3-pip zip
+pacman -S git python tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-freetype mingw-w64-x86_64-libvorbis \
+mingw-w64-x86_64-libxml2 mingw-w64-x86_64-luajit mingw-w64-x86_64-mesa mingw-w64-x86_64-meson \
+mingw-w64-x86_64-ninja mingw-w64-x86_64-nsis mingw-w64-x86_64-openal mingw-w64-x86_64-pkg-config \
+mingw-w64-x86_64-SDL2 mingw-w64-x86_64-suitesparse
 ```
 When asked to proceed with the installation, press y and hit enter.
 
