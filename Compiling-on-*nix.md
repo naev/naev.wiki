@@ -4,7 +4,6 @@ This is a short guide to compiling Naev on *nix-based systems.
 First install the Naev dependencies. They should be fairly common on most systems. They are:
 
 * SDL
-* SDL_mixer
 * OpenGL
 * libxml 2
 * Freetype 2
@@ -34,10 +33,9 @@ apt-get install build-essential automake libsdl2-dev libsdl2-image-dev \
 ```
 
 ## Gentoo
-sdl-mixer requires vorbis support
 
 ```sh
-emerge media-libs/libsdl media-libs/sdl-image media-libs/sdl-mixer virtual/opengl\
+emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
   dev-libs/libxml2 media-libs/freetype media-libs/libpng media-libs/openal\
   media-libs/libvorbis sys-devel/binutils dev-libs/libzip
 ```
@@ -52,19 +50,14 @@ pacman -S --needed automake autoconf autoconf-archive pkg-config
 Then, install the dependencies:
 
 ```sh
-pacman -S --needed sdl2 sdl2_image sdl2_mixer libxml2 freetype2 libpng libvorbis libzip
+pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip
 ```
 
-Or, if you would rather build with SDL 1.2, use the following:
-
-```sh
-pacman -S --needed sdl sdl_image sdl_mixer libxml2 freetype2 libpng libvorbis libzip
-```
 ## Fedora and Other RHEL-based Distributions
 To compile Naev you'll need to install the following packages:
 
 ```sh
-sudo dnf install make automake gcc intltool autoconf-archive SDL2-devel SDL2_image-devel SDL2_mixer-devel \
+sudo dnf install make automake gcc intltool autoconf-archive SDL2-devel SDL2_image-devel \
   libxml2-devel fontconfig-devel libpng12-devel openal-soft-devel libvorbis-devel \
   binutils-devel libzip-devel gettext-devel mesa-libGLU-devel itstool
 ```
@@ -72,7 +65,7 @@ sudo dnf install make automake gcc intltool autoconf-archive SDL2-devel SDL2_ima
 For running a prebuilt or compiled binary, make sure you have the following packages installed:
 
 ```sh
-sudo dnf install SDL2 SDL2_mixer SDL2_image mesa-libGLU libxml2 \
+sudo dnf install SDL2 SDL2_image mesa-libGLU libxml2 \
   fontconfig libpng12 openal-soft libvorbis libzip 
 ```
 
