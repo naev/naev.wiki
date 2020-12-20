@@ -13,7 +13,7 @@ If you're running on Linux through Steam, try running Naev using the Steam Linux
 
 If problems persist and you're on Linux or MacOS, start Naev from a terminal and open a new bug report, including Naev's output.
 
-On Windows, please do the same, but attach the files "stdout.txt" and "stderr.txt", which can be found in the directory where you installed Naev, commonly C:\Program Files\Naev.
+On Windows, please do the same, but attach the files "stdout.txt" and "stderr.txt", which can be found in the directory where you installed Naev, commonly `C:\Program Files\Naev`.
 
 ## I see a warning message and can’t run Naev on MacOS!
 
