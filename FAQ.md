@@ -184,6 +184,9 @@ Currently no, however we accept contributions from everyone and actively encoura
 ## How can I translate Naev to my language?
 Naev uses Gettext for translation. The translation files are found in the `po` subdirectory.
 
+## I updated my git repo and the build fails with `error: ‘Shaders {aka struct Shaders_}’ has no member named ‘font_outline’`. What gives?
+The build system changed from Autotools (which builds in the source tree by default) to Meson (which builds out of tree). If possible, try using `make distclean` (or a `git clean` command, carefully) to remove existing build outputs. The specific files responsible for that build error are `src/shaders.gen.h` and `src/shaders.gen.c` (generated C sources), and deleting them will resolve this error.
+
 (NOTE: More to be written …)
 
 [lua-api]: <https://naev.org/api> "Naev Lua API"
