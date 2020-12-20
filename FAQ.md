@@ -45,7 +45,7 @@ This is caused by a change to the news feed ([#1178](https://github.com/naev/nae
 This will erase your entire news feed and allow it to be repopulated naturally (as if starting a new game).
 
 ## Sound doesn't work on Windows.
-Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from here.
+Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
 If you're running through Steam, It will be installed for you.
 
 ## When I accelerate or fire certain weapons, Naev crashes. (Windows)
