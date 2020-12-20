@@ -1,17 +1,5 @@
 # Installing and Troubleshooting
 
-## I just installed the game and tried running it and it exits right away or says "INSERT NDATA"!
-
-You are most likely missing the ndata and only have the binary. Try downloading the ndata related to your version from the [releases](https://github.com/naev/naev/releases) page. 
-
-Place it into the same directory as your Naev binary and start the game again. The following table is accurate for our official builds.
-
-| OS | Location for ndata |
-| --- | --- |
-| Windows | `C:\Program Files\Naev\` or `C:\Program Files (x86)\Naev\` |
-| macOS | `naev.app/Contents/Resources/` |
-| Linux	| `~/.local/share/naev/` will usually work. |
-
 ## I want to live on the bleeding edge!
 Well.. that's more of a statement than a question but, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page.
 
