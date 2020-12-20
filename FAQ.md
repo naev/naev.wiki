@@ -47,15 +47,6 @@ If you're attempting to compile Naev and get this error, refer to [Compiling on 
 
 For more specific help installing Naev on your system, please ask your question on [Discord](https://discord.gg/nd2M5BR) or the [Steam Community](https://steamcommunity.com/app/598530/discussions/) discussions forum.
 
-## I can't see my ship / the menu looks broken / I get a weird crash immediately on launch
-
-Your graphics card (or driver) doesn't support VBOs. To remedy the graphical issues, you can disable VBOs and mipmaps in the graphics options menu, or edit conf.lua and add these lines to the bottom:
-
-```
-vbo = false
-mipmaps = false
-```
-
 ## My news feed in the bar is messed up.
 
 This is caused by a change to the news feed ([#1178](https://github.com/naev/naev/pull/1178)). It only affects old saves. To fix it for your save, simply do the following:
