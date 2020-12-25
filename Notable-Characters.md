@@ -5,5 +5,7 @@
 ## Empire
 * Lt. Commander Dimitri: part of collective campaign
 * Commodore Keer: part of collective campaign
+* Captain Zakred: bad guy lackey in collective mission
+* Commodore Welsh: bad guy main boss in collective mission
 * Commander Soldner: empire shipping
 * Lieutenant Czesc: empire long distance shipping 
