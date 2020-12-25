@@ -20,7 +20,7 @@
 * [[Galactic Pirates]]
 * [[The Collective]]
 * [[Spoilers]]
-  * [[Important Characters]]
+  * [[Notable Characters]]
 
 ### [[Manual]]
 
