@@ -70,7 +70,12 @@ sudo dnf install SDL2 SDL2_image mesa-libGLU libxml2 \
 ```
 
 ## Compiling
-First, clone the Git repository.
+First, clone the Git repository. Make sure to pull to submodules with:
+
+```sh
+git submodule init
+git submodule update
+```
 
 If using Git, create the build directory with:
 
