@@ -18,3 +18,13 @@
 * Commodore Welsh: bad guy main boss in collective campaign
 * Commander Soldner: empire shipping
 * Lieutenant Czesc: empire long distance shipping 
+
+## Dvaered
+* Colonel Urnus: Main hobby: finding and destroying FLF bases
+* General Klank: In charge of the invasion of the Frontier
+* Major Tam: General Klank's assistant
+* Captain Hamfresser: Spacemarine in the Frontier invasion campaign
+* Captain Leblanc: Pilot from the Frontier invasion campaign
+* Lieutenant Strafer: Pilot from the Frontier invasion campaign
+* Lord Battleaddict: Brutal warlord, rival of General Klank
+* Colonel Hamelsen: Lord Battleaddict's assistant and main antagonist of the Frontier invasion
