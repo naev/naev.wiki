@@ -11,11 +11,12 @@ CI is handled in a single workflow: located at `.github/workflows/naev_ci.yml` a
 
 You can view the status of any CI runs in the 'Actions' tab on the main repository page, or by going [**here**](https://github.com/naev/naev/actions?query=workflow%3ACI)
 
-This workflow spins up 4 'runners'
-1. 64bit Ubuntu Linux 18.04LTS (`ubuntu-latest`)
-2. 64bit Windows Server 2019 (`windows-latest`)
-3. macOS 10.15 Catalina (`macos-latest`)
-4. Lua Documentation (`ubuntu-latest`) 
+This workflow starts 7 'jobs' per run:
+  * Package_Source (Tests packaging of the dist, and is required by all additional jobs)
+  * 
+  * 
+  * 
+  * 
 
 These runners will install the needed build dependencies and attempt to compile Naev. 
 
