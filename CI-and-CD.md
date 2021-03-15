@@ -11,12 +11,12 @@ CI is handled in a single workflow: located at `.github/workflows/naev_ci.yml` a
 
 You can view the status of any CI runs in the 'Actions' tab on the main repository page, or by going [**here**](https://github.com/naev/naev/actions?query=workflow%3ACI)
 
-This workflow starts 7 'jobs' per run:
+This workflow starts 5 'jobs' per run:
   * Package_Source (Tests packaging of the dist, and is required by all additional jobs)
-  * 
-  * 
-  * 
-  * 
+  * Linux_Compile_Naev (This job is a matrix, and spawns 3 children. Each of these children test-build Naev in our 3 Linux testing environments.)  
+  * Windows_Compile_Naev (Cross-compiles Naev for Windows platforms, making use of the [M cross environment.](https://mxe.cc/#introduction)
+  * Darwin_Compile_Naev (Cross-compiles Naev for macOS platforms (SDK Level 10.3), making use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross)
+  * Lua_Documentation  (Tests the build process of the LUA, C, and GraphViz project documentation.)
 
 These runners will install the needed build dependencies and attempt to compile Naev. 
 
