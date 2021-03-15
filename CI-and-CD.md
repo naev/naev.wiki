@@ -7,7 +7,7 @@ If you're reading this, it's assumed you know partially know how Github Actions 
 
 # Continuous Integration
 ## Workflow and runners
-CI is handled in a single workflow: located at `.github/workflows/naev_ci.yml` and is triggered when a pull request is submitted, or a push has been made the the Naev repository.
+CI is handled in a single workflow: located at [`.github/workflows/naev_ci.yml`](https://github.com/naev/naev/blob/main/.github/workflows/naev_ci.yml) and is triggered when a pull request is submitted, or a push has been made the the Naev repository.
 
 You can view the status of any CI runs in the 'Actions' tab on the main repository page, or by going [**here**](https://github.com/naev/naev/actions?query=workflow%3ACI)
 
