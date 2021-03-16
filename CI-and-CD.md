@@ -7,7 +7,7 @@ If you're reading this, it's assumed you know partially know how Github Actions 
 
 # Continuous Integration
 ## Workflow and runners
-CI is handled in a single workflow: located at [`.github/workflows/naev_ci.yml`](https://github.com/naev/naev/blob/main/.github/workflows/naev_ci.yml) and is triggered when a pull request is submitted, or a push has been made the the Naev repository.
+CI is handled in a single workflow located at [`.github/workflows/naev_ci.yml`](https://github.com/naev/naev/blob/main/.github/workflows/naev_ci.yml) and is triggered when a pull request is submitted, or a push has been made the the [`naev/naev`](https://github.com/naev/naev/) repository.
 
 You can view the status of any CI runs in the 'Actions' tab on the main repository page, or by going [**here**](https://github.com/naev/naev/actions?query=workflow%3ACI)
 
@@ -127,9 +127,9 @@ macOS builds make use of the cross-file in [`utils/build/macos_cross_osxcross.in
 
 This job is responsible for test building Naev documentaiton using our [`naev-linux-latest`](https://github.com/users/ProjectSynchro/packages/container/package/naev-linux-latest) build environment, and is directly dependant on all previously mentioned jobs.
 
-Documentation builds are tested on naev/naev for all workflow triggers (both `push` and `pull-request` triggers) this ensures that our Lua documentation hosted at [naev.org/api](https://naev.org/api) is able to be generated, and only is tested assuming the Naev test-build passes.
+Documentation builds are tested on naev/naev for all workflow triggers (both `push` and `pull-request` triggers) this ensures that our Lua documentation hosted is able to be generated, and only is tested assuming the Naev test-build passes.
 
-When the trigger to start this job is a `push` trigger and this job is not being run on a fork, a Github API trigger is sent to the [`naev/naev.github.io`]() repository to trigger a deployment of the API documentation, ensuring it remains synced with development.
+When the trigger to start this job is a `push` trigger and this job is not being run on a fork, a Github API trigger is sent to the [`naev/naev.github.io`](https://github.com/naev/naev.github.io/) repository to trigger a deployment of the API documentation, ensuring it remains synced with development.
 
 Assuming deployment is successfully; the updated documentation is visible [**here**](https://naev.org/api).
 
