@@ -30,11 +30,11 @@
 ### Development
 
 * [[History of Naev]]
+* [[Campaign Structure]]
+* [[CI and CD]]
+* [[Coding Style]]
 * [[Compiling on *nix]]
 * [[Compiling on Windows]]
 * [[Debugging]]
-* [[CI and CD]]
-* [[Coding Style]]
-* [[Campaign Structure]]
 * [[Mission Scripting]]
 * [[Mission Ideas]]
