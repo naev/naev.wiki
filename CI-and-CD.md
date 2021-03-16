@@ -28,25 +28,25 @@ These containers are used for all jobs in our CI and CD workflows, from test bui
 Our current Infrastructure dockerfiles and sources are located [**here**](https://github.com/ProjectSynchro/synchros-sexy-docker-containers).
 Further details about each image will be documented on the wiki [**here**](https://github.com/ProjectSynchro/synchros-sexy-docker-containers/wiki)
 
-All platforms that are not native Linux, are cross compiled using the pre-configured environments, with assistance of the [Meson cross-files](https://mesonbuild.com/Cross-compilation.html) located [**here**](https://github.com/naev/naev/tree/main/utils/build).
+All platforms that are not native Linux, are cross compiled using these configured environments, with assistance of the [Meson cross-files](https://mesonbuild.com/Cross-compilation.html) located [**here**](https://github.com/naev/naev/tree/main/utils/build).
 These `ini` files define which tools should be used when test-building Naev, in the case of Windows builds, build tool wrappers for the [M cross environment](https://mxe.cc/#introduction) are referenced in [`windows_cross_mxe.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mxe.ini).
 
 ## Workflow Jobs
 
-#### Package_Source
+### Package_Source
 
 This job is responsible for testing if the Naev dist can be properly generated from the source tree. If this job fails to run, none of the below jobs will start and the CI run will be considered a failure.
 
 There are 3 `steps` for this job
   * "Checkout Naev Repository"
-    * Checks out the [`naev/naev`](https://github.com/naev/naev/) repository to the work folder under the subdirectory of 'source'. This also includes any git submodules as well.
+    * Checks out the [`naev/naev`](https://github.com/naev/naev/) repository to the work folder under the sub-directory of 'source'. This also includes any git submodules as well.
   * "Package Dist"
     * Runs `meson setup` and `meson dist`, outputting a tar.xz archive and SHA256 Checksum.
   * "Upload Dist Artifact"
     * Uploads the outputs of the prior step (e.g. naev-*.*.*.tar.xz) for use with the later jobs, as they make use of the Naev dist for builds.
     * This artefact is named `naev-dist-GITSHA`
 
-#### Linux_Compile_Naev 
+### Linux_Compile_Naev 
 
 This job is responsible for test building Naev in our 3 Linux build environments, and is directly dependant on the [Package_Source](#package_source) job. 
 
@@ -58,21 +58,21 @@ These environments are:
   * [naev-steamruntime](https://github.com/users/ProjectSynchro/packages/container/package/naev-steamruntime)
     * This image is based on [Steam Runtime 2: Soldier](https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md), and is used for building Linux releases for Steam. It has back-ported versions of utilities such as [Meson](https://mesonbuild.com/) preinstalled and provides a supported and stable Steam Linux release target.
 
-##### Test-build steps
+#### Test-build steps
 
 These steps are more-or-less copy paste for all platforms we test for, however each platform has it's share of special options that need to be passed into Meson to succeed in building.
 
   * Get Source
     * Downloads the `naev-dist-GITSHA` artefact from the [Package_Source](#package_source) job for use in later steps.
   * Extract Source
-    * Extracts `naev-*.*.*.tar.xz` to the working directory, under the subdirectory of 'source'.
+    * Extracts `naev-*.*.*.tar.xz` to the working directory, under the sub-directory of 'source'.
   * Meson Setup
-    * Runs `meson setup` configuring a meson build into the subdirectory of 'build'.
+    * Runs `meson setup` configuring a meson build into the sub-directory of 'build'.
   * Upload Setup Log
     * Regardless of the success of the 'Meson Setup' step, a setup log will be uploaded to help debug potential build issues.
     * This artefact is named `imagename-GITSHA-setup-log`
   * Meson Compile
-    * Runs `meson compile` in the 'build' subdirectory, test-building Naev.
+    * Runs `meson compile` in the 'build' sub-directory, test-building Naev.
   * Upload Compile Log
     * Regardless of the success of the 'Meson Compile' step, a compile log will be uploaded to help debug potential compilation errors or warnings.
     * This artefact is named `imagename-GITSHA-compile-log`
@@ -85,17 +85,17 @@ These steps are more-or-less copy paste for all platforms we test for, however e
     * Regardless of the success of the 'Test Install' step, an install log will be uploaded to help debug potential installation errors.
     * This artefact is named `imagename-GITSHA-install-log`
 
-##### Linux-specific steps
+#### Linux-specific steps
 
 These steps are only run for the [Linux_Compile_Naev ](#linux_compile_naev) job.
 
   * Compile AppImage
-    * This job calls on [`utils/buildAppImage.sh`](https://github.com/naev/naev/blob/main/utils/buildAppImage.sh) to test-build a release [AppImage](https://docs.appimage.org/introduction/index.html). Passing this check is a prerequisite for a release to be considered `taggable`, as this script is also used with our [Continuous Deployment](#continuous-deployment) setup for Linux releases on [Itch.io]() and [Github]().
+    * This job calls on [`utils/buildAppImage.sh`](https://github.com/naev/naev/blob/main/utils/buildAppImage.sh) to test-build a release [AppImage](https://docs.appimage.org/introduction/index.html). Passing this check is a prerequisite for a release to be considered `taggable`, as this script is also used with our [Continuous Deployment](#continuous-deployment) setup for Linux releases on [Itch.io](https://naev.itch.io/naev) and [Github](https://github.com/naev/naev/releases).
   * Upload AppImage Compile Log
     * Regardless of the success of the 'Compile AppImage' step, an AppImage compile log will be uploaded to help debug potential compilation errors or warnings.
     * This artefact is named `imagename-GITSHA-AppImageBuild-log`
 
-#### Windows_Compile_Naev
+### Windows_Compile_Naev
 
 This job is responsible for test building Naev in our Windows build environment, and is directly dependant on the [Package_Source](#package_source) job. 
 
@@ -105,11 +105,11 @@ This environment is:
 
 Build steps are outlined [**here**](#test-build-steps)
 
-##### Windows-specific notes
+#### Windows-specific notes
 
 Windows builds make use of the cross-file in [`utils/build/windows_cross_mxe.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mxe.ini) as this defines which tool wrappers should be used, and provides [Wine]() as a method of running binaries.
 
-#### Darwin_Compile_Naev
+### Darwin_Compile_Naev
 
 This job is responsible for test building Naev in our Darwin/macOS build environment, and is directly dependant on the [Package_Source](#package_source) job.  
 
@@ -119,11 +119,11 @@ This environment is:
 
 Build steps are outlined [**here**](#test-build-steps)
 
-##### macOS-specific notes
+#### macOS-specific notes
 
 macOS builds make use of the cross-file in [`utils/build/macos_cross_osxcross.ini`](https://github.com/naev/naev/blob/main/utils/build/macos_cross_osxcross.ini) as this defines which tool wrappers should be used.
 
-#### Lua_Documentation
+### Lua_Documentation
 
 This job is responsible for test building Naev documentaiton using our [`naev-linux-latest`](https://github.com/users/ProjectSynchro/packages/container/package/naev-linux-latest) build environment, and is directly dependant on all previously mentioned jobs.
 
