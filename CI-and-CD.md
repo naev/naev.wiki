@@ -39,7 +39,7 @@ This job is responsible for testing if the Naev dist can be properly generated f
 
 There are 3 `steps` for this job
   * "Checkout Naev Repository"
-    * Checks out the `naev/naev` repository to the work folder under the subdirectory of 'source'. This also includes any git submodules as well.
+    * Checks out the [`naev/naev`](https://github.com/naev/naev/) repository to the work folder under the subdirectory of 'source'. This also includes any git submodules as well.
   * "Package Dist"
     * Runs `meson setup` and `meson dist`, outputting a tar.xz archive and SHA256 Checksum.
   * "Upload Dist Artifact"
