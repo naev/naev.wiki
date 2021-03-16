@@ -16,7 +16,7 @@ This workflow starts 5 'jobs' per run:
   * `Linux_Compile_Naev` (This job is a matrix, and spawns 3 children. Each of these children test-build Naev in our 3 Linux testing environments.)  
   * `Windows_Compile_Naev` (Cross-compiles Naev for Windows platforms, making use of the [M cross environment.](https://mxe.cc/#introduction)
   * `Darwin_Compile_Naev` (Cross-compiles Naev for macOS platforms (SDK Level 10.3), making use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross)
-  * Lua_Documentation  (Tests the build process of the Lua, C, and GraphViz project documentation.)
+  * `Lua_Documentation`  (Tests the build process of the Lua, C, and GraphViz project documentation.)
 
 These runners will install the needed build dependencies and attempt to compile Naev. 
 
