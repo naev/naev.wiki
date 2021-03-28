@@ -54,19 +54,17 @@ pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip
 ```
 
 ## Fedora and Other RHEL-based Distributions
-To compile Naev you'll need to install the following packages:
+First make sure you have the build tools installed:
 
 ```sh
-sudo dnf install make automake gcc intltool autoconf-archive SDL2-devel SDL2_image-devel \
-  libxml2-devel fontconfig-devel libpng12-devel openal-soft-devel libvorbis-devel \
-  binutils-devel libzip-devel gettext-devel mesa-libGLU-devel itstool
+sudo dnf install meson ninja-build gcc 
 ```
 
-For running a prebuilt or compiled binary, make sure you have the following packages installed:
+Then, install the dependencies:
 
 ```sh
-sudo dnf install SDL2 SDL2_image mesa-libGLU libxml2 \
-  fontconfig libpng12 openal-soft libvorbis libzip 
+sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel \
+  libxml2-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
 ## Compiling
