@@ -1,15 +1,16 @@
 # Installing and Troubleshooting
 
 ## I want to live on the bleeding edge!
-Well.. that's more of a statement than a question but, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page.
+Well.. that's more of a statement than a question but, you can grab nightly releases on the [nightly release](https://github.com/naev/naev/releases/tag/nightly) page, on Steam and on itch.io.
 
-Running on Steam? try the nightly branch. This is accessible in the Properties dialog. Navigate to the "BETAS" tab, and select "nightly - Nightly Builds" from the dropdown.
+On Steam this is accessible in the Properties dialog:
+Navigate to the "BETAS" tab, and select `nightly - Nightly Builds` from the dropdown.
 
 ## The game does nothing when I try to run it!
 
 If you are running on Linux, you may be missing some dependencies. You can find the list of dependencies on the [Compiling on *nix](https://github.com/naev/naev/wiki/Compiling-on-%2Anix) page. On Linux, you can run your distribution's package manager (e.g. Synaptic on Ubuntu, and apt-get from the command line of any Debian-derived distributions).
 
-If you're running on Linux through Steam, try running Naev using the Steam Linux Runtime. This is accessible in the Properties dialog. Check "Force the use of a specific Steam Play compatibility tool", and select "Steam Linux Runtime" from the dropdown.
+If you're running on Linux through Steam, try running Naev using the Steam Linux Runtime. This is accessible in the Properties dialog. Check "Force the use of a specific Steam Play compatibility tool", and select "Steam Linux Runtime (Soldier)" from the dropdown.
 
 If problems persist and you're on Linux or MacOS, start Naev from a terminal and open a new bug report, including Naev's output.
 
