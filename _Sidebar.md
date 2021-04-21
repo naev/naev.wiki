@@ -37,5 +37,6 @@
 * [[Compiling on Windows]]
 * [[Debugging]]
 * [[Needed-Artwork:-Characters]]
+* [[Needed-Artwork:-Outfits]]
 * [[Mission Scripting]]
 * [[Mission Ideas]]
