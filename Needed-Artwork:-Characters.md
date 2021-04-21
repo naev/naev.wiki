@@ -1,4 +1,4 @@
-With the move to Visual Novel-type graphics, we need a significant amount of new artwork for full body characters. Currently they are being rendered at 1000 x 1415 pixels, but other resolutions also work. They should be roughly from the ankle/knee (depending on size) to the top of the head.
+With the move to Visual Novel-type graphics, we need a significant amount of new artwork for full body characters. Currently they are being rendered at 1000 x 1415 pixels, but other resolutions also work. They should be roughly from the ankle/knee (depending on size) to the top of the head. Current examples can be found in https://github.com/naev/naev-artwork-production/tree/main/gfx/vn/characters
 
 ## Needed Characters (Specific)
 * Chuckaluck dealer: rough Dvaered individual (gender indifferent) in independent clothing
