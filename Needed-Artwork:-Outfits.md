@@ -15,7 +15,7 @@ EDIT: Some of these are being removed in the rebalance PR, #1660, and have been 
   * Love Letter
   * Star of Valor
   * Pentagram of Valor
-  * Swamp Bomb
+  * Swamp Bombing
 * Repeating Railgun (currently using "railgun", same as Railgun)
 * Heavy Ripper Cannon (currently using "ripper", same as Ripper Cannon)
 * ~~Mass Driver MK2/MK3 (currently using "gatling", same as Mass Driver MK1)~~ [Removed by #1660]
