@@ -1,5 +1,10 @@
 With the move to Visual Novel-type graphics, we need a significant amount of new artwork for full body characters. Currently they are being rendered at 1000 x 1415 pixels, but other resolutions also work. They should be roughly from the ankle/knee (depending on size) to the top of the head. Current examples can be found in https://github.com/naev/naev-artwork-production/tree/main/gfx/vn/characters
 
+## Important Considerations
+* Resolution should be high (ideally over 1000 x 1415 pixels)
+* Ideally it should be in an open format (krita, gimp, etc.)
+* Diversity of characters is important (skin tones, body type, etc.)
+
 ## Needed Characters (Specific)
 * Chuckaluck dealer: rough Dvaered individual (gender indifferent) in independent clothing
 * Minerva CEO: fairly wealthy individiual (gender indifferent)
@@ -14,4 +19,3 @@ With the move to Visual Novel-type graphics, we need a significant amount of new
 * Frontier characters. We don't have military uniforms for the Frontier, though I'm not entirely sure we want that (we might want them to depend exclusively on the FLF for war). In any case, maybe we should have some sort of defined look for Frontier civilians (maybe a look shared with the FLF pilots). I'm not sure what that would be, though.
 * Empire civilian characters. Not essential, but it could be nice to have some sort of defining Empire civilian characteristic clothing. I'm not sure what that would be.
 * Trader characters. Again, not essential, but it could be nice to have some defining feature for traders, though I'm not sure what that could be.
-* More variation for people of color. Right now options for making non-white portraits are very limited and this could really use some expansion.
