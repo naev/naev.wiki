@@ -36,5 +36,6 @@
 * [[Compiling on *nix]]
 * [[Compiling on Windows]]
 * [[Debugging]]
+* [[Needed-Artwork:-Characters]]
 * [[Mission Scripting]]
 * [[Mission Ideas]]
