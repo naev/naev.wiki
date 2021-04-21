@@ -1,3 +1,11 @@
+With the move to Visual Novel-type graphics, we need a significant amount of new artwork for full body characters. Currently they are being rendered at 1000 x 1415 pixels, but other resolutions also work. They should be roughly from the ankle/knee (depending on size) to the top of the head.
+
+## Needed Characters (Specific)
+* Chuckaluck dealer: rough Dvaered individual (gender indifferent) in independent clothing
+* Minerva CEO: fairly wealthy individiual (gender indifferent)
+
+## Needed Characters (Generic)
+
 * All Soromid characters. Soromid should look genetically modified, and Soromid military should probably have some kind of uniform (like other factions).
 * All Proteron characters. The way Proteron society is structured suggests that all Proteron civilians should probably be dressed in an almost militaristic way, and we also need military uniforms for officials.
 * Serra-class Sirius civilian portraits.
