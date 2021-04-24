@@ -8,6 +8,12 @@ With the move to Visual Novel-type graphics, we need a significant amount of new
 ## Needed Characters (Specific)
 * Chuckaluck dealer: rough Dvaered individual (gender indifferent) in independent clothing
 * Minerva CEO: fairly wealthy individiual (gender indifferent)
+* Major Tam (male): middle-aged Dvaered officer. Rather cunning and sympathetic by dvaered standards.
+* Captain Leblanc (female): rather young Dvaered pilot. Typical "severe but fair" squadron commander.
+* Lieutenant Strafer (male): rather young Dvaered pilot. Very similar to Leblanc.
+* General Klank (male): middle-aged Dvaered general.
+* Captain Hamfresser (male): middle-aged Dvaered spacemarine. He is a cyborg, with all kinds of bio and cyber implants. He should look extremely robust and dangerous, but also dependant to his artificial organs. "daredevil" kind of squad leader.
+* Sergeant Nikolov (female): Younger and female version of Hamfresser.
 
 ## Needed Characters (Generic)
 
