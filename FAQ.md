@@ -107,11 +107,11 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 
 ## Where is conf.lua stored?
 
-| OS | Path | Notes |
-| --- | --- | --- |
-| Windows | %APPDATA%\naev\conf.lua | |
-| macOS | ~/Library/Application Data/naev/conf.lua | Prior to 0.6.0, OS X used the Linux path. |
-| Linux | ~/.config/naev/conf.lua | |
+| OS | Path |
+| --- | --- |
+| Windows | %APPDATA%\naev\conf.lua |
+| macOS | ~/Library/Preferences/org.naev.Naev/conf.lua |
+| Linux | ~/.config/naev/conf.lua |
 
 
 # Gameplay
