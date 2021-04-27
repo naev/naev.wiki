@@ -97,11 +97,11 @@ These are all known launch options for Naev when run from the commandline:
 
 ## Where are saves and screenshots stored?
 
-| OS |Path | Notes |
-| --- | --- | --- |
-| Windows | %APPDATA%\naev\ | |
-| macOS | ~/Library/Application Data/naev/ | Prior to 0.6.0, OS X used the Linux path. |
-| Linux | ~/.local/share/naev/ | |
+| OS |Path |
+| --- | --- |
+| Windows | %APPDATA%\naev\ |
+| macOS | ~/Library/Preferences/org.naev.Naev/ |
+| Linux | ~/.local/share/naev/ |
 
 Saves and screenshots can be found in the saves and screenshots directories, respectively.
 
@@ -123,7 +123,7 @@ As of 0.4.0 the keybindings window within the game is able to reassign keys in a
 
 While still useful, the below information is no longer necessary for most players:
 
-Linux users can edit the file at `~/.config/naev/conf.lua`, macOS users can edit the file at `~/Library/Application Data/naev/conf.lua` and Windows users can ed it the file at `%APPDATA%\naev\conf.lua`. At the bottom of the file, you can find the keybindings. Each line will look something like this:
+Linux users can edit the file at `~/.config/naev/conf.lua`, macOS users can edit the file at `~/Library/Preferences/org.naev.Naev/conf.lua` and Windows users can ed it the file at `%APPDATA%\naev\conf.lua`. At the bottom of the file, you can find the keybindings. Each line will look something like this:
 
 ```
 --accel          = { type = "keyboard", key = "up", mod = "any" }
