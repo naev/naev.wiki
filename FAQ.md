@@ -100,7 +100,7 @@ These are all known launch options for Naev when run from the commandline:
 | OS |Path |
 | --- | --- |
 | Windows | %APPDATA%\naev\ |
-| macOS | ~/Library/Preferences/org.naev.Naev/ |
+| macOS | ~/Library/Application Support/org.naev.Naev/ |
 | Linux | ~/.local/share/naev/ |
 
 Saves and screenshots can be found in the saves and screenshots directories, respectively.
