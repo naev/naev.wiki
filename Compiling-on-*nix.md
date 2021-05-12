@@ -63,8 +63,8 @@ sudo dnf install meson ninja-build gcc
 Then, install the dependencies:
 
 ```sh
-sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel \
-  libxml2-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
+sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel libxml2-devel \
+  libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
 ## Compiling
