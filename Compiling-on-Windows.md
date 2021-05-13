@@ -45,32 +45,28 @@ Clone the git repo. You can do this by entering:
 
 ```bash
 git clone https://github.com/naev/naev.git <dir>
+cd <dir>
+git submodule init
+git submodule update
+git config submodule.recurse true
 ```
-Where \<dir\> is the name of the subdirectory to clone into (defaulting to "naev").
-
-Before trying to build, make sure you are in the folder of your git repo. In case it wasn't obvious, you can use the following command:
-
-```bash
-cd <path-to-repo>
-```
-
-With the command "pwd" you can check if you are in the right folder.
+Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 
 ### Step 2:
 
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> .
+meson setup <build dir> . --prefix="$(pwd)"/source/extras/windows/installer --bindir=bin -Dndata_path=bin
 ```
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-meson setup <build dir> . --cross-file linux-mingw-w64-64bit.txt
+meson setup <build dir> . --prefix="$(pwd)"/source/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
-**Note:** You should only need to do this once.
+**Note:** You should only need to do this once. After the first setup, you can update these settings using the `meson configure` command from the `<build dir>`.
 
 ### Step 3:
 
@@ -80,19 +76,14 @@ When ready, just `cd` into the `<build dir>` created on step 2, and run
 meson compile
 ```
 
-If everything went without any errors, you should have a naev.exe in the current directory! However, it may not be able to find the DLL files it needs to start.
+If everything went without any errors, you should have a naev.exe in the current directory! However, it probably won't be able to find the DLL files it needs to start.
 
-**Note:** If you do not have itstool installed, xgettext will be used. This currently does not work on windows so use of itstool is required.
 ### Building the release installer and zip:
 
-From the root of the cloned repo folder run the following: 
+On Windows, the `meson install` command packages everything (including the required DLL files) into an NSIS installer.
 
 ```bash
-git submodule update --init --recursive
-./extras/windows/packageWindows.sh
+meson install
 ```
-An NSIS installer and a zip with all the DLLS required to play outside of MSYS2 will be generated.
 
-**Note:** When running ./extras/windows/packageWindows.sh, you will need to run the git submodule command, as this downloads the script used to collect DLLs.
-
-**Note:** If you start Naev from anywhere other than the MSYS command prompt, the game may complain about missing DLL files. You can run the above script and a zipped folder with all the needed DLLs will be generated
+Running this installer is the easiest way get the compiled game to work without complaining about missing DLL files.
