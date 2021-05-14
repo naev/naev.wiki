@@ -57,8 +57,9 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> . --prefix="$(pwd)"/source/extras/windows/installer --bindir=bin -Dndata_path=bin
+meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
 ```
+where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
