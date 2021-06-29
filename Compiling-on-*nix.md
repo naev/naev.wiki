@@ -3,15 +3,23 @@ This is a short guide to compiling Naev on *nix-based systems.
 # Dependencies
 First install the Naev dependencies. They should be fairly common on most systems. They are:
 
-* SDL
+* SDL 2
+* SDL2_image
 * OpenGL
+* libwebp
 * libxml 2
 * Freetype 2
 * libpng 1.2
 * OpenAL
 * libvorbis
 * binutils
-* libzip
+
+Building is faster if these are also available:
+
+* GLPK
+* LuaJIT
+* physfs
+* SuiteSparse (cxsparse)
 
 ## Debian Wheezy, Ubuntu 14.04 and Newer
 Since 0.6.0-beta2, Naev's official binaries use SDL 2, available since Ubuntu 14.04 and Debian Wheezy (via wheezy-backports).
@@ -63,7 +71,7 @@ sudo dnf install meson ninja-build gcc
 Then, install the dependencies:
 
 ```sh
-sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel libxml2-devel \
+sudo dnf install binutils-devel fontconfig-devel freetype-devel glpk-devel libpng12-devel libxml2-devel \
   libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
