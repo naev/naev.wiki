@@ -10,7 +10,7 @@ This is a short guide on how to set up a compiling environment on Windows, and u
 
 To build, install the following:
 ```bash
-pacman -S git tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-freetype mingw-w64-x86_64-libvorbis \
+pacman -S git tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-freetype mingw-w64-x86_64-glpk mingw-w64-x86_64-libvorbis \
 mingw-w64-x86_64-libwebp mingw-w64-x86_64-libxml2 mingw-w64-x86_64-luajit mingw-w64-x86_64-mesa \
 mingw-w64-x86_64-meson mingw-w64-x86_64-ninja mingw-w64-x86_64-nsis mingw-w64-x86_64-openal \
 mingw-w64-x86_64-pkg-config mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-suitesparse
@@ -26,7 +26,7 @@ Thus, the setup could look like
 pacman -S git meson lib32-gcc-libs nsis python-pip
 yay -S mingw-w64-gcc mingw-w64-pkg-config wine-x64 mingw-w64-openblas-lapack mingw-w64-metis              
 # Manually build mingw-w64-gmp from AUR, after correcting the dependency on wine.
-yay -S mingw-w64-freetype2-bootstrap mingw-w64-gettext mingw-w64-libpng mingw-w64-libxml2 mingw-w64-openal mingw-w64-sdl2_mixer mingw-w64-suitesparse                                                        
+yay -S mingw-w64-freetype2-bootstrap mingw-w64-gettext mingw-w64-glpk mingw-w64-libpng mingw-w64-libwebp mingw-w64-libxml2 mingw-w64-openal mingw-w64-sdl2_mixer mingw-w64-suitesparse                                                        
 ```
 You will also need a [cross file](https://mesonbuild.com/Cross-compilation.html) for the Meson build.
 This setup could look like
