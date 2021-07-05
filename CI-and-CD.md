@@ -25,8 +25,8 @@ These runners will install the needed build dependencies and attempt to compile 
 All build environments are built in the form of [Docker](https://docs.docker.com/get-started/overview/) containers. 
 These containers are used for all jobs in our CI and CD workflows, from test builds to documentation generation.
 
-Our current Infrastructure dockerfiles and sources are located [**here**](https://github.com/ProjectSynchro/synchros-sexy-docker-containers).
-Further details about each image will be documented on the wiki [**here**](https://github.com/ProjectSynchro/synchros-sexy-docker-containers/wiki)
+Our current Infrastructure dockerfiles and sources are located [**here**](https://github.com/naev/naev-infrastructure).
+Further details about each image will be documented on the wiki [**here**](https://github.com/naev/naev-infrastructure/wiki)
 
 All platforms that are not native Linux, are cross compiled using these configured environments, with assistance of the [Meson cross-files](https://mesonbuild.com/Cross-compilation.html) located [**here**](https://github.com/naev/naev/tree/main/utils/build).
 These `ini` files define which tools should be used when test-building Naev, in the case of Windows builds, build tool wrappers for the [M cross environment](https://mxe.cc/#introduction) are referenced in [`windows_cross_mxe.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mxe.ini).
