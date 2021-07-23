@@ -86,7 +86,7 @@ git submodule update
 If using Git, create the build directory with:
 
 ```sh
-meson build
+meson setup build .  #or ("meson build", which is a shortcut for the same thing and NOT its own Meson command)
 ```
 
 Move into the build directory with:
