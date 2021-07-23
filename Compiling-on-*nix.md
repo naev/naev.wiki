@@ -11,6 +11,7 @@ First install the Naev dependencies. They should be fairly common on most system
 * Freetype 2
 * libpng 1.2
 * OpenAL
+* OpenBLAS (or, in principle, any [BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) implementation)
 * libvorbis
 * binutils
 
