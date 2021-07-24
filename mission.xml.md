@@ -1,14 +1,12 @@
-Like any XML document, [`dat/mission.xml`][] contains exactly one root element. In this case, the `<Missions>` start tag and it's corresponding `</Missions>` end tag begin and end the root element of the [`dat/mission.xml`][] document. 
-
-The root element contains multiple `<mission></mission>` child elements, which define individual missions.
+Naev no longer has a centralized `mission.xml` file, so the XML meta-data is embedded at the top of each mission or event file. It must be embedded inbetween Lua block comments that start with `--[[` and end with `--]]`. Like any XML document, the headercontains exactly one root element.
 
 ## Sample Mission Element
 
-The following XML snippet demonstrates all the tags that can make up the XML portion of a Naev mission:
+The following XML snippet demonstrates all the tags that can make up the XML portion of a Naev mission (excluding the Lua block comment):
 
 ```xml
+<?xml version='1.0' encoding='utf8'?>
 <mission name="Example 2">
- <lua>example2</lua>
  <flags>
   <unique />
  </flags>
@@ -31,10 +29,6 @@ The `<mission></mission>` xml element and its child elements determine some basi
 ### Mission Element
 
 The `<mission></mission>` element defines an individual mission. Each `<mission>` start tag has a `name` attribute, declared in the form `name="sample name"` placed after `<mission` and before the concluding `>` of the start tag. The mission element must contain a `<lua></lua>` element and an `<avail></avail>` element with appropriate content, and can also contain an optional `<flags></flags>` element.
-
-### Lua Element
-
-The `<lua></lua>` element can contain text, but not another XML tags or elements. It links the mission XML element to a corresponding Lua file. To find the file, the Naev engine looks in the directory [`dat/missions/`][] for a file with the same name as the content of the element, without the `.lua` filename suffix. In the example snippet above, the element `<lua>example2</lua>` points to the file `dat/missions/example2.lua`. This element can also point to files in subdirectories. `<lua>tutorial/tutorial</lua>` points to the file [`dat/missions/tutorial/tutorial.lua`][], which is the main mission script for the Tutorial mission. If the `<lua></lua>` element names a file that Naev can't find, the mission will not appear in the game.
 
 ### Flags Element
 
