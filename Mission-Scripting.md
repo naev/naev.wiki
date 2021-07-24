@@ -10,9 +10,9 @@ A mission is offered to the player through one of several means. Most missions a
 
 To make a mission work, an entry point file for the mission with the following is needed:
 
-- An XML header: [[mission.xml]]
+- An XML header:
 
-  The file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information.
+  The file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information. It is wrapped in comments `--[[` and `--]]` so it is not run as Lua code.
 
 - A `create()` function in the mission script
 
@@ -36,7 +36,7 @@ To make an event work, the following is needed:
 
 - An XML header:
 
-  Like the missions, the file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information.
+  Like the missions, the file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information. It is wrapped in comments `--[[` and `--]]` so it is not run as Lua code.
 
 - A `create()` function in the event script
 
