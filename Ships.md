@@ -43,7 +43,7 @@ Ships designed to supply settlements in dangerous zones of space. They are also 
    + Transport troops (close to the front-line)
 
 * Ships of this class:
-   + Rhino and variant (default, Pirate)
+   + Rhino and variant (default, [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
 
 ## Bulk Freighter (heavy or superheavy?)
 
@@ -67,7 +67,7 @@ Small ships used for exploration, or as radar cover for a fleet.
 
 * Ships of this class:
    + Schroedinger (default)
-   + Scout Drone (Za'lek)
+   + Scout Drone ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
 
 ## Interceptor (ultralight)
 
@@ -88,10 +88,10 @@ Small ships used to intercept quick targets that are unable to defend themselves
 
 * Ships of this class:
    + Hyena (default)
-   + Shark and variants (default, Empire, Pirate)
-   + Brigand (Soromid)
-   + Light Drone (Za'lek)
-   + Fidelity (Sirius)
+   + Shark and variants (default, [Empire](https://github.com/naev/naev/wiki/The-Empire), [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Brigand ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
+   + Light Drone ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
+   + Fidelity ([Sirius](https://github.com/naev/naev/wiki/House-Sirius))
 
 ## Fighter (light)
 
@@ -109,10 +109,10 @@ Small multi-usage ships. A launcher can be installed on most of them to make the
    + Corvettes
 
 * Ships of this class:
-   + Lancelot and variant (default, Empire)
-   + Vendetta and variants (default, Dvaered, Pirate)
-   + Heavy Drone (Za'lek)
-   + Reaver (Soromid)
+   + Lancelot and variant (default, [Empire](https://github.com/naev/naev/wiki/The-Empire))
+   + Vendetta and variants (default, [Dvaered](https://github.com/naev/naev/wiki/House-Dvaered), [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Heavy Drone ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
+   + Reaver ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
 
 ## Bomber (light)
 
@@ -133,10 +133,10 @@ Small anti-heavy ships. They use torpedoes to neutralize heavy ships during mass
    + Corvettes
 
 * Ships of this class:
-   + Ancestor and variants (default, Dvaered, Pirate)
-   + Shaman (Sirius)
-   + Bomber Drone (Za'lek)
-   + Marauder (Soromid)
+   + Ancestor and variants (default, [Dvaered](https://github.com/naev/naev/wiki/House-Dvaered), [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Shaman ([Sirius](https://github.com/naev/naev/wiki/House-Sirius))
+   + Bomber Drone ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
+   + Marauder ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
 
 ## Corvette (medium)
 
@@ -159,11 +159,11 @@ Medium multi-usage ships. They can be equipped with launchers in order to play t
    + Fighters (Bomber corvette)
 
 * Ships of this class:
-   + Admonisher and variants (default, Empire, Pirate)
-   + Phalanx and variants (default, Dvaered, Pirate)
-   + Odium (Soromid)
-   + Sting (Za'lek)
-   + Preacher (Sirius)
+   + Admonisher and variants (default, [Empire](https://github.com/naev/naev/wiki/The-Empire), [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Phalanx and variants (default, [Dvaered](https://github.com/naev/naev/wiki/House-Dvaered), [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Odium ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
+   + Sting ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
+   + Preacher ([Sirius](https://github.com/naev/naev/wiki/House-Sirius))
 
 ## Destroyer (medium-heavy)
 
@@ -180,10 +180,10 @@ Destroyers tend to use cannons against corvettes and above, and turrets against 
    + Battleships
 
 * Ships of this class:
-   + Pacifier and variant (default, Empire)
-   + Vigilance and variant (default, Dvaered)
-   + Demon (Za'lek)
-   + Nyx (Soromid)
+   + Pacifier and variant (default, [Empire](https://github.com/naev/naev/wiki/The-Empire))
+   + Vigilance and variant (default, [Dvaered](https://github.com/naev/naev/wiki/House-Dvaered))
+   + Demon ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek))
+   + Nyx ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
 
 ## Cruiser (heavy)
 
@@ -202,9 +202,9 @@ Massive firepower ships. They mainly use their turrets to shoot at Destroyers an
    + Battleships
 
 * Ships of this class:
-   + Kestrel and variant (default, Pirate)
-   + Hawking and variant (default, Empire)
-   + Ira (Soromid)
+   + Kestrel and variant (default, [Pirate](https://github.com/naev/naev/wiki/Galactic-Pirates))
+   + Hawking and variant (default, [Empire](https://github.com/naev/naev/wiki/The-Empire))
+   + Ira ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
 
 ## Battleship (super-heavy)
 
@@ -222,10 +222,10 @@ Highly Armored ships. They deal as much damage as possible to Destroyers and big
    + Bombers
 
 * Ships of this class:
-   + Mephisto (Za'lek)
-   + Vox (Soromid)
-   + Goddard and variant (default, Dvaered)
-   + Dogma (Sirius)
+   + Mephisto ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek)))
+   + Vox ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
+   + Goddard and variant (default, [Dvaered](https://github.com/naev/naev/wiki/House-Dvaered))
+   + Dogma ([Sirius](https://github.com/naev/naev/wiki/House-Sirius))
 
 ## Carrier (super-heavy)
 
@@ -237,8 +237,8 @@ These ships have a strategic importance as they supply the light ships, but have
    + Transport troops and equipment
 
 * Ships of this class:
-   + Peacemaker (Empire)
-   + Diablo (Za'lek)
-   + Hephaestus (Za'lek)
-   + Arx (Soromid)
-   + Divinity (Sirius)
+   + Peacemaker ([Empire](https://github.com/naev/naev/wiki/The-Empire))
+   + Diablo ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek)))
+   + Hephaestus ([Za'lek](https://github.com/naev/naev/wiki/House-Za'lek)))
+   + Arx ([Soromid](https://github.com/naev/naev/wiki/The-Soromid))
+   + Divinity ([Sirius](https://github.com/naev/naev/wiki/House-Sirius))
