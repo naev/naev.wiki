@@ -1,4 +1,4 @@
-Naev no longer has a centralized `mission.xml` file, so the XML meta-data is embedded at the top of each mission or event file. It must be embedded inbetween Lua block comments that start with `--[[` and end with `--]]`. Like any XML document, the headercontains exactly one root element.
+Naev no longer has a centralized `mission.xml` file, so the XML meta-data is embedded at the top of each mission or event file. It must be embedded inbetween Lua block comments that start with `--[[` and end with `--]]`. Like any XML document, the header contains exactly one root element.
 
 ## Sample Mission Element
 
