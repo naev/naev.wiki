@@ -8,13 +8,11 @@ A Lua script is a plaintext file using the `.lua` file extension. No special too
 
 A mission is offered to the player through one of several means. Most missions are started when the player has landed and talks to an NPC in the spaceport bar, but it's also possible for missions to start in other places. Typically, the player will be given a brief explanation of what the mission is about, as well as the opportunity to decline. Once the mission starts, the player may choose to cancel the mission at any time by going to the **`Information Menu`** (default key <kbd>i</kbd>), selecting the mission on the **`Missions`** tab and clicking the **`abort`** button. Otherwise, the player can complete or fail the mission, depending on their performance.
 
-To make a mission work, the following is needed:
+To make a mission work, an entry point file for the mission with the following is needed:
 
-- An entry in [[mission.xml]]
+- An XML header: [[mission.xml]]
 
-  The master mission index (found in [`dat/mission.xml`][dat-mission]) is what the game uses for reference. This file determines the in-game name of the mission, and it tells the game where the mission script is located. It also tells the game when and where to spawn the mission. Note that the path for the mission file is relative to [`dat/missions/`][dat-missions].
-
-  See the [[mission.xml]] article for more information.
+  The file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information.
 
 - A `create()` function in the mission script
 
@@ -36,9 +34,9 @@ Events are much like missions in that they use largely the same API and can make
 
 To make an event work, the following is needed:
 
-- An entry in [[Event.xml|event.xml]]
+- An XML header:
 
-  The master event index (found in [`dat/event.xml`][dat-event]) is what the game uses for reference. This file determines the in-game name of the event, and it tells the game where the event script is located. It also tells the game when and where to spawn the event. Note that the path for the event file is relative to [`dat/events`][dat-events].
+  Like the missions, the file header contains meta-data for the mission for things like how it triggers, and what requirements it has. See the [[mission.xml]] article for more information.
 
 - A `create()` function in the event script
 
@@ -60,7 +58,7 @@ The best way to learn to develop missions for Naev is by implementing them. If y
 
 ### Spawning a pilot
 
-Pilots can be added using [`pilot.add()`][pilot-add], which spawns fleets defined in [`dat/fleet.xml`][dat-fleet], or using [`pilot.addRaw()`][pilot-addraw], which spawns ships defined in [`dat/ships/`][dat-ships].
+Pilots can be added using [`pilot.add()`][pilot-add] which spawns ships defined in [`dat/ships/`][dat-ships].
 
 AI names are taken from the AI script file names, found in [`dat/ai/`][ai-dir].
 
@@ -74,7 +72,7 @@ Mission scripts are loaded when you load a game. If you make a change to your sc
 
 If you want to force start an event while testing use [`naev.eventStart()`][naev-eventstart] from the Lua console in the game (default hotkey <kbd>F2</kbd>). To force start missions use [`naev.missionStart()`][naev-missionstart]. The name passed to these functions comes from the relevant xml file. For example:
 
-To start the mission described in the script [`dat/missions/neutral/reynir.lua`][neutral-reynir], first, find its `<mission>` tag in [`dat/mission.xml`][dat-mission], which is:
+To start the mission described in the script [`dat/missions/neutral/reynir.lua`][neutral-reynir], first, find its `<mission>` tag in the header, which is:
 
 ```xml
 <mission name="Hot dogs from space">
@@ -88,7 +86,7 @@ The function call to force start this mission would be:
 naev.missionStart("Hot dogs from space")
 ```
 
-For the event described in the script [`dat/events/neutral/kidnapped.lua`][neutral-kidnapped], its corresponding `<event>` tag in [`dat/event.xml`][dat-event] is:
+For the event described in the script [`dat/events/neutral/kidnapped.lua`][neutral-kidnapped], its corresponding `<event>` tag the header is:
 
 ```xml
 <event name="Kidnapped">
