@@ -74,6 +74,7 @@ Small ships used for exploration, or as radar cover for a fleet.
 Small ships used to intercept quick targets that are unable to defend themselves.
 
 * Purposes:
+   + Personal transport
    + Police
    + Localization of hostile ships
    + Interception of fleeing hostiles
