@@ -2,14 +2,15 @@
 
 The exact coding style for Naev has been asked before. First off let's mention the two golden rules of Naev coding development:
 
-* We want contributions rather than scare off contributors. Therefore we are not really strict. However if you do a good job following our coding style you shall be praised for it.
-* We want readable and well documented code. Even if you've done an awesome optimization, if we can't understand it, chances are it'll get rewritten or modified in a way that creates bugs. So please focus on readability first and then optimizations second. 
+* We want to welcome rather than scare off contributors. Therefore we are not really strict. However if you do a good job following our coding style you shall be praised for it.
+* It is FUNDAMENTAL that everything be clearly documented. We want new and veteran developers to be able to rely on generated API docs. <sup>[1](#mesonfootnote)</sup>
+* We want readable and well documented code. Even if you've done an awesome optimization, if we can't understand it, chances are it'll get rewritten or modified in a way that creates bugs. So please focus on readability first and then optimizations second.
 
-# Some Details
+## C Code
 
-## Doxygen
+### Doxygen
 
-It is FUNDAMENTAL that everything be clearly documented. To help with this it's generally a good idea to use doxygen. For example we can do:
+To help with this it's generally a good idea to use Doxygen. For example we can do:
 
 ```c
 /**
@@ -28,9 +29,11 @@ int foo_isBar( foo_t foo )
 }
 ```
 
-This is a clear way to document. However, doxygen does not exclude you from documenting the code also. Especially if it's a complicated part.
+This is a clear way to document. However, Doxygen does not exclude you from documenting the code also. Especially if it's a complicated part.
 
-## Indentation
+Many functions in the `nlua_*.c` source files (and `ai.c`) are exported to Lua. Their doc comments look different, because they're auto-translated for use by LDoc. Directives like `@luatparam`, `@luareturn`, and `@luafunc` correspond to LDoc's `@tparam@`, `@return`, `@func`.
+
+### Indentation
 
 We use 3 spaces instead of tabs. This can be achieved by putting the following in your `~/.vimrc`:
 
@@ -41,7 +44,7 @@ set shiftwidth=3        " more indents
 set expandtab           " use spaces instead of tabs
 ```
 
-## Function Declarations
+### Function Declarations
 
 Generally we declare functions as:
 
@@ -64,26 +67,25 @@ type function (void)
 }
 ```
 
-## Variables
+### Variables
 
-We declare variables at the top of the function right after the opening bracket. Note that when declaring pointers we do differently from function declarations. For example:
+Variable declaration statements themselves follow the same style as function parameters, except for pointers. Instead of `type1* param1`, we place the `*` symbol next to the symbol, to make compound declarations clearer: `type *pointer, not_pointer;`
+
+Naev's tradition is to declare variables at the top of the function right after the opening bracket.
+This is fine, but for newer code the preference is to declare variables at the start of a scope:
 
 ```c
-void function( type* pointer )
+void function (void)
 {
-   type *pointer, not_pointer;
+   for (int i=0; i<N; i++) {
+      int cats_seen = 0;
+
+      some_code();
+   }
 }
 ```
 
-The point is to increase readability as:
-
-```c
-type* pointer, not_pointer;
-```
-
-Is harder to understand.
-
-## Conditional Expressions
+### Conditional Expressions
 
 We use the following formatting:
 
@@ -133,4 +135,16 @@ for (i=0;i<N;i++) {
 }
 ```
 
-This helps make code more readable. 
+This helps make code more readable.
+
+### Arrays
+
+Many data structures include variable-sized arrays. Naev has a standard tool for this declared and documented in `array.h`. Any time you have two variables representing an array and its size, consider using this tool.
+
+## Lua
+
+TODO: How LDoc works, how to make libraries and format `require` statements, translatable string formatting, where to put mission text (vs. what's traditional), how and when to use `vn`.
+
+***
+
+<a name="mesonfootnote">1</a>: The meson build process generates HTML C and Lua docs in the `docs` subdir, as long as `doxygen` and `ldoc` are available. Lua API docs are mirrored [here](https://naev.org/api/).
