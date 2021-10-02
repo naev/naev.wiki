@@ -143,7 +143,55 @@ Many data structures include variable-sized arrays. Naev has a standard tool for
 
 ## Lua
 
-TODO: How LDoc works, how to make libraries and format `require` statements, translatable string formatting, where to put mission text (vs. what's traditional), how and when to use `vn`.
+translatable string formatting, where to put mission text (vs. what's traditional), how and when to use `vn`.
+
+### Mission/Event Scripts
+Missions and events are powered by Lua scripts containing an XML comment and a standard set of function definitions.
+For an example, see `docs/missions/mission_template.lua`.
+Naev developers have learned some lessons along the way; not all scripts are going to be perfect role models.
+Best practices include:
+
+* Always use gettext for user-visible text. Naev provides 3 flavors to all Lua scripts `_("text")` translates a string. `N_("text")` is a no-op (does not translate), but marks its input as a translatable string. `n_("%d cat", "%d cats", n)` translates an expression which may be plural.
+* Keep the global variables clear and simple. Naev will preserve active missions' variables in saved games (except not tables, except yes tables with the `__save` field set). If you refactor the way your globals work, users` active missions might break.
+* Prefer to put the text in-line. (There's a widespread pattern of putting all the strings at the top of the file, sometimes in tables with names like `misn_desc`. This was done with good intentions, but it tends to backfire.)
+* Prefer to use `fmt.f()` instead of `string.format`. For more info: [fmt.f](https://naev.org/api/modules/format.html#f), [Issue #1905](https://github.com/naev/naev/issues/1905).
+* Use scientific notation: "250e6" is a less error-prone way to write 250 million than "250000000". (Proper scientific notation would be "2.5e8", but in this author's opinion "250e6" is clearer.)
+
+### Libraries
+
+Some Lua scripts, mainly those in `dat/scripts`, are meant to be reused.
+
+The best practice (not always followed by older code) is for libraries to define a single table of functions and `return` it.
+Usage looks like `local nice_lib = require "common.nice_lib"` (in case of a library located at `dat/scripts/common/nice_lib.lua`).
+This form avoids namespace pollution: this statement doesn't define any variables except `nice_lib`.
+
+Ideally, all library scripts should be documented. This is handled by LDoc, which is an improved LuaDoc but still a highly temperamental piece of software. To document `dat/scripts/common/nice_lib.lua` you would: add it to `dat/scripts/meson.build`, add a module description and `@module` directive to a block comment on top of the file, and add doc comments in front of functions.
+
+LDoc is not Doxygen. There is no `@brief` directive. Parameters can be typed and/or optional. You can put an example function call after `@usage`. Unexpected breakage is the norm; it's a good idea to browse `docs/lua/index.html` in your build directory after a `meson compile`.
+
+Combined example:
+```lua
+--[[--
+   A nice library.
+    
+   @module nice_lib
+--]]
+local nice_lib = {}
+
+--[[--
+   Calculate the square of the input.
+
+   @usage y = square(x)                
+
+   @tparam[opt=0] x The number to square.
+   @treturn number The input times itself.
+--]]
+function nice_lib.square( x )
+   return (x or 0)^2
+end 
+
+return nice_lib
+```
 
 ***
 
