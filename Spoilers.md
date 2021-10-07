@@ -64,7 +64,7 @@ Time, as it turned out, was swiftly on the side of [[the Collective]]. When news
 
 # The Proteron
 
-The Incident had severed all the major jump routes between House Proteron and the rest of the galaxy, effectively marooning the worlds that survived behind an impenetrable barrier. The Proteron, discarding their old and now meaningless title, began to rebuild. Without trade and communications, they was completely left to their own devices. A period of regression followed where the authorities abandoned the idea of war for expansion, economic development, and population growth. Nonetheless, slowly but surely, the Proteron regained the strength they had lost in the disaster.
+The Incident had severed all the major jump routes between House Proteron and the rest of the galaxy, effectively marooning the worlds that survived behind an impenetrable barrier. The Proteron, discarding their old and now meaningless title, began to rebuild. Without trade and communications, they were completely left to their own devices. A period of regression followed where the authorities abandoned the idea of war for expansion, economic development, and population growth. Nonetheless, slowly but surely, the Proteron regained the strength they had lost in the disaster.
 
 The Proteron have now once again set their sights on the rest of the galaxy. As the only ones with continued knowledge of hypergates, they have investigated and fixed the problem that caused the Incident, and they have continued to investigate possible ways to get past the Nebula. It's only a matter of time before the Proteron strike again.
 
