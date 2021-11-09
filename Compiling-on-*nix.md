@@ -33,10 +33,10 @@ apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libgl1-mesa-dri \
 For compiling, you'll need the additional:
 
 ```sh
-apt-get install build-essential automake libsdl2-dev libsdl2-image-dev \
+apt-get install build-essential git libsdl2-dev libsdl2-image-dev \
   libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
-  libvorbis-dev binutils-dev libzip-dev libiberty-dev autopoint intltool \
-  autoconf-archive libfontconfig1-dev itstool libphysfs-dev libopenblas-dev libsuitesparse-dev
+  libvorbis-dev binutils-dev libiberty-dev intltool libfontconfig1-dev \
+  libphysfs-dev libopenblas-dev libsuitesparse-dev
 ```
 
 You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 appears to be defective). Otherwise, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
@@ -82,14 +82,14 @@ sudo dnf install doxygen lua-ldoc graphviz
 ```
 
 ## Compiling
-First, clone the Git repository. Make sure to pull to submodules with:
+First, clone the git repository with all git submodules by running:
 
 ```sh
-git submodule init
-git submodule update
+git clone --recursive https://github.com/naev/naev.git naev
+cd naev
 ```
 
-If using Git, create the build directory with:
+Next, setup the build directory with:
 
 ```sh
 meson setup build .  #or ("meson build", which is a shortcut for the same thing and NOT its own Meson command)
