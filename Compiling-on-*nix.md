@@ -35,8 +35,8 @@ For compiling, you'll need the additional:
 ```sh
 apt-get install build-essential git libsdl2-dev libsdl2-image-dev \
   libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
-  libvorbis-dev binutils-dev libiberty-dev intltool libfontconfig1-dev \
-  libphysfs-dev libopenblas-dev libsuitesparse-dev
+  libvorbis-dev binutils-dev libwebp-dev libiberty-dev intltool \
+  libfontconfig1-dev libphysfs-dev libopenblas-dev libsuitesparse-dev
 ```
 
 You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 appears to be defective). Otherwise, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
