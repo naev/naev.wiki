@@ -32,10 +32,12 @@
 
 * [[History of Naev]]
 * [[Campaign Structure]]
+* Compiling
+  * [[Compiling on *nix]]
+  * [[Compiling on Windows]]
+  * [[Compiling on macOS]]
 * [[CI and CD]]
 * [[Coding Style]]
-* [[Compiling on *nix]]
-* [[Compiling on Windows]]
 * [[Debugging]]
 * [[Needed-Artwork:-Characters]]
 * [[Needed-Artwork:-Outfits]]
