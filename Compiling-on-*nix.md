@@ -14,6 +14,7 @@ First install the Naev dependencies. They should be fairly common on most system
 * OpenBLAS (or, in principle, any [BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) implementation)
 * libvorbis
 * binutils
+* pyyaml (Used for generating the credits.)
 
 Building is faster if these are also available:
 
@@ -35,13 +36,14 @@ For compiling, you'll need the additional:
 ```sh
 apt-get install build-essential git meson libsdl2-dev libsdl2-image-dev \
   libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
-  libvorbis-dev binutils-dev libwebp-dev libiberty-dev intltool \
+  libvorbis-dev binutils-dev libwebp-dev libiberty-dev intltool python3-yaml \
   libfontconfig1-dev libphysfs-dev libopenblas-dev libsuitesparse-dev
 ```
 
 You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 appears to be defective). Otherwise, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
 
-## Gentoo
+## Gentoo 
+(**Dependencies here are out-of-date, contributors welcome!**)
 
 ```sh
 emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
@@ -49,7 +51,8 @@ emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
   media-libs/libvorbis sys-devel/binutils dev-libs/libzip
 ```
 
-## Arch
+## Arch 
+(**Dependencies here are probably out-of-date, contributors welcome!**)
 First make sure you have autotools and pkg-config installed:
 
 ```sh
@@ -73,8 +76,8 @@ Then, install these build-time dependencies:
 
 ```sh
 sudo dnf install binutils-devel fontconfig-devel freetype-devel glpk-devel libpng12-devel libxml2-devel \
-  libvorbis-devel libwebp-devel libunibreak-devel luajit-devel openal-soft-devel openblas-devel physfs-devel SDL2-devel \
-  SDL2_image-devel suitesparse-devel   
+  libvorbis-devel libwebp-devel libunibreak-devel luajit-devel openal-soft-devel openblas-devel physfs-devel \
+  python3-pyyaml SDL2-devel SDL2_image-devel suitesparse-devel   
 ```
 If needed, you can install the following packages to allow for generation of documentation.
 ```sh
