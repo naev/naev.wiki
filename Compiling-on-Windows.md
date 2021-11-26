@@ -63,7 +63,7 @@ where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-meson setup <build dir> . --prefix="$(pwd)"/source/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
+meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
