@@ -32,9 +32,9 @@ Merge naev-website:upcoming to main and push. The website should update.
 
 If you have the power, visit [the steam builds page](https://partner.steamgames.com/apps/builds/598530) and update the appropriate branch to the newly pushed build. Workflows aren't allowed to touch the app branches, so this step is manual.
 
-Steam announcements can be added through the client (TODO: confirm). You want to create a new "event", cloning and editing the last one. You should be able to paste HTML from the website.
+Steam announcements can be added through the [landing page](https://partner.steamgames.com/apps/landing/598530): Community & Moderation, Post/Manage Events & Announcements, and clone/edit the last one. You should be able to paste HTML from the website.
 
-Itch announcements can be added through the client as well. (TODO: confirm)
+Itch announcements can be added through the client as well: Edit game, Devlog, Write a new post.
 
 # Rejoice
 It's time to celebrate with pineapple pizza, Naev's official party food.
