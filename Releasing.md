@@ -30,7 +30,7 @@ Merge naev-website:upcoming to main and push. The website should update.
 
 # App Stores
 
-If you have the power, visit [the steam builds page](https://partner.steamgames.com/apps/builds/598530) and update the appropriate branch to the newly pushed build. Workflows aren't allowed to touch the app branches, so this step is manual.
+Full releases only: Visit [the steam builds page](https://partner.steamgames.com/apps/builds/598530) and update the default branch to the newly pushed build. Workflows aren't allowed to touch the default branch, so this step is manual.
 
 Steam announcements can be added through the [landing page](https://partner.steamgames.com/apps/landing/598530): Community & Moderation, Post/Manage Events & Announcements, and clone/edit the last one. You should be able to paste HTML from the website.
 
