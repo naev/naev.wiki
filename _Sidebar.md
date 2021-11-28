@@ -37,6 +37,7 @@
   * [[Compiling on Windows]]
   * [[Compiling on macOS]]
 * [[CI and CD]]
+* [[Releasing]]
 * [[Coding Style]]
 * [[Debugging]]
 * [[Needed-Artwork:-Characters]]
