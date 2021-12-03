@@ -9,16 +9,18 @@ If you're reading this, it's assumed you know partially know how Github Actions 
 ## Workflow and runners
 CI is handled in a single workflow located at [`.github/workflows/naev_ci.yml`](https://github.com/naev/naev/blob/main/.github/workflows/naev_ci.yml) and is triggered when a pull request is submitted, or a push has been made the the [`naev/naev`](https://github.com/naev/naev/) repository.
 
-You can view the status of any CI runs in the 'Actions' tab on the main repository page, or by going [**here**](https://github.com/naev/naev/actions?query=workflow%3ACI)
+You can view the status of any CI runs in the 'Actions' tab on the main repository page. \
+You can also click here: [![CI](https://github.com/naev/naev/actions/workflows/naev_ci.yml/badge.svg)](https://github.com/naev/naev/actions/workflows/naev_ci.yml)
 
 This workflow starts 5 'jobs' per run:
-  * `Package_Source` (Tests packaging of the dist, and is required by all additional jobs)
-  * `Linux_Compile_Naev` (This job is a matrix, and spawns 3 children. Each of these children test-build Naev in our 3 Linux testing environments.)  
-  * `Windows_Compile_Naev` (Cross-compiles Naev for Windows platforms, making use of the [M cross environment.](https://mxe.cc/#introduction)
-  * `Darwin_Compile_Naev` (Cross-compiles Naev for macOS platforms (SDK Level 10.3), making use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross)
-  * `Lua_Documentation`  (Tests the build process of the Lua, C, and GraphViz project documentation.)
+  * [`Package_Source`](#Package_Source) (Tests packaging of the dist, and is required by all additional jobs)
+  * [`Linux_Compile_Naev`](#Linux_Compile_Naev) (This job is a matrix, and spawns 3 children. Each of these children test-build Naev in our 3 Linux testing environments.)  
+  * [`Windows_Compile_Naev`](#Windows_Compile_Naev) (Cross-compiles Naev for Windows platforms, making use of the [MinGW toolchain.](https://fedoraproject.org/wiki/MinGW)
+  * [`Darwin_Compile_Naev`](#Darwin_Compile_Naev) (Cross-compiles Naev for macOS platforms (SDK Level 10.3), making use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross)
+  * [`Lua_Lint`](#Lua_Lint)  (Lints our lua scripts., making use of [luacheck](https://github.com/mpeterv/luacheck).)
+  * [`Lua_Documentation`](#Lua_Documentation)  (Tests the build process of the Lua, C, and GraphViz project documentation.)
 
-These runners will install the needed build dependencies and attempt to compile Naev. 
+These jobs will attempt to compile Naev. 
 
 ## Build Environments
 
@@ -29,7 +31,7 @@ Our current Infrastructure dockerfiles and sources are located [**here**](https:
 Further details about each image will be documented on the wiki [**here**](https://github.com/naev/naev-infrastructure/wiki)
 
 All platforms that are not native Linux, are cross compiled using these configured environments, with assistance of the [Meson cross-files](https://mesonbuild.com/Cross-compilation.html) located [**here**](https://github.com/naev/naev/tree/main/utils/build).
-These `ini` files define which tools should be used when test-building Naev, in the case of Windows builds, build tool wrappers for the [M cross environment](https://mxe.cc/#introduction) are referenced in [`windows_cross_mxe.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mxe.ini).
+These `ini` files define which tools should be used when test-building Naev, in the case of Windows builds, build tool wrappers for the [MinGW toolchain](https://fedoraproject.org/wiki/MinGW) are referenced in [`windows_cross_mingw.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mingw.ini).
 
 ## Workflow Jobs
 
@@ -90,7 +92,7 @@ These steps are more-or-less copy paste for all platforms we test for, however e
 These steps are only run for the [Linux_Compile_Naev ](#linux_compile_naev) job.
 
   * Compile AppImage
-    * This job calls on [`utils/buildAppImage.sh`](https://github.com/naev/naev/blob/main/utils/buildAppImage.sh) to test-build a release [AppImage](https://docs.appimage.org/introduction/index.html). Passing this check is a prerequisite for a release to be considered `taggable`, as this script is also used with our [Continuous Deployment](#continuous-deployment) setup for Linux releases on [Itch.io](https://naev.itch.io/naev) and [Github](https://github.com/naev/naev/releases).
+    * This job calls on [`utils/buildAppImage.sh`](https://github.com/naev/naev/blob/main/utils/buildAppImage.sh) to test-build a release [AppImage](https://docs.appimage.org/introduction/index.html). Passing this check is a prerequisite for a [release](https://github.com/naev/naev/wiki/Releasing) to be considered `taggable`, as this script is also used with our [Continuous Deployment](#continuous-deployment) setup for Linux releases on [Itch.io](https://naev.itch.io/naev) and [Github](https://github.com/naev/naev/releases).
   * Upload AppImage Compile Log
     * Regardless of the success of the 'Compile AppImage' step, an AppImage compile log will be uploaded to help debug potential compilation errors or warnings.
     * This artefact is named `imagename-GITSHA-AppImageBuild-log`
@@ -101,13 +103,13 @@ This job is responsible for test building Naev in our Windows build environment,
 
 This environment is: 
   * [naev-windows](https://github.com/users/ProjectSynchro/packages/container/package/naev-windows)
-    * This image is based on [Ubuntu 20.04](https://ubuntu.com/blog/ubuntu-20-04-lts-arrives), and makes use of the [M cross environment.](https://mxe.cc/#introduction) Additionally, build tools like [Meson](https://mesonbuild.com/) and documentation build tools like [LDoc](https://github.com/lunarmodules/LDoc) are available and configured to be on PATH.
+    * This image is based on [`fedora-minimal:latest`](https://registry.fedoraproject.org/repo/fedora-minimal/tags/), and makes use of the [MinGW toolchain](https://fedoraproject.org/wiki/MinGW). Additionally, build tools like [Meson](https://mesonbuild.com/) are available and configured to be on PATH.
 
-Build steps are outlined [**here**](#test-build-steps)
+Build steps are outlined here: [**Test-build steps**](#test-build-steps)
 
 #### Windows-specific notes
 
-Windows builds make use of the cross-file in [`utils/build/windows_cross_mxe.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mxe.ini) as this defines which tool wrappers should be used, and provides [Wine]() as a method of running binaries.
+Windows builds make use of the cross-file in [`utils/build/windows_cross_mingw.ini`](https://github.com/naev/naev/blob/main/utils/build/windows_cross_mingw.ini) as this defines which tool wrappers should be used.
 
 ### Darwin_Compile_Naev
 
@@ -115,29 +117,60 @@ This job is responsible for test building Naev in our Darwin/macOS build environ
 
 This environment is: 
   * [naev-macos](https://github.com/users/ProjectSynchro/packages/container/package/naev-macos)
-    * This image is based on [Ubuntu 20.04](https://ubuntu.com/blog/ubuntu-20-04-lts-arrives), and makes use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross) Additionally, build tools like [Meson](https://mesonbuild.com/) and documentation build tools like [LDoc](https://github.com/lunarmodules/LDoc) are available and configured to be on PATH.
+    * This image is based on [`fedora-minimal:latest`](https://registry.fedoraproject.org/repo/fedora-minimal/tags/), and makes use of the [OSXCross toolchain.](https://github.com/tpoechtrager/osxcross) Additionally, build tools like [Meson](https://mesonbuild.com/) are available and configured to be on PATH.
 
-Build steps are outlined [**here**](#test-build-steps)
+Build steps are outlined here: [**Test-build steps**](#test-build-steps)
 
 #### macOS-specific notes
 
 macOS builds make use of the cross-file in [`utils/build/macos_cross_osxcross.ini`](https://github.com/naev/naev/blob/main/utils/build/macos_cross_osxcross.ini) as this defines which tool wrappers should be used.
 
+### Lua_Lint
+
+This job is responsible for running [luacheck](https://github.com/mpeterv/luacheck) using our [`naev-linux-latest`](https://github.com/users/ProjectSynchro/packages/container/package/naev-linux-latest) build environment, and is directly dependant on all previously mentioned jobs.
+
+The definition file that houses all rules that [luacheck](https://github.com/mpeterv/luacheck) follows is located in [`.luacheckrc`](https://github.com/naev/naev/blob/main/.luacheckrc)
+
+#### Job steps
+
+  * Get Source
+    * Downloads the `naev-dist-GITSHA` artefact from the [Package_Source](#package_source) job for use in later steps.
+  * Extract Source
+    * Extracts `naev-*.*.*.tar.xz` to the working directory, under the sub-directory of 'source'.
+  * Meson Setup
+    * Runs `meson setup` configuring a meson build into the sub-directory of 'build'.
+  * Meson Test
+    * Runs `meson compile` in the 'build' sub-directory, test-building Naev.
+  * Upload Test Log
+    * Regardless of the success of the 'Meson Test' step, a test log will be uploaded to help clean up any code issues. 
+    * This artefact is named `GITSHA-lualint-testlog`
+
 ### Lua_Documentation
 
-This job is responsible for test building Naev documentaiton using our [`naev-linux-latest`](https://github.com/users/ProjectSynchro/packages/container/package/naev-linux-latest) build environment, and is directly dependant on all previously mentioned jobs.
+This job is responsible for test building Naev documentaiton using our [`naev-docs`](https://github.com/users/ProjectSynchro/packages/container/package/naev-docs) environment, and is directly dependant on [Lua_Lint](#lua_lint).
 
-Documentation builds are tested on naev/naev for all workflow triggers (both `push` and `pull-request` triggers) this ensures that our Lua documentation hosted is able to be generated, and only is tested assuming the Naev test-build passes.
+#### Job steps
 
-When the trigger to start this job is a `push` trigger and this job is not being run on a fork, a Github API trigger is sent to the [`naev/naev.github.io`](https://github.com/naev/naev.github.io/) repository to trigger a deployment of the API documentation, ensuring it remains synced with development.
+  * Get Source
+    * Downloads the `naev-dist-GITSHA` artefact from the [Package_Source](#package_source) job for use in later steps.
+  * Extract Source
+    * Extracts `naev-*.*.*.tar.xz` to the working directory, under the sub-directory of 'source'.
+  * Meson Setup
+    * Runs `meson setup` configuring a meson build into the sub-directory of 'build', and disabling the naev executable from being built.
+  * Meson Compile
+    * Runs `meson compile` in the 'build' sub-directory, test-building Naev Documentation.
+  * Trigger API Documentation Update
+    * This step is triggered by a `push` trigger and will not run on a fork. It sends a `repository_dispatch` trigger to the [`naev/naev.github.io`](https://github.com/naev/naev.github.io/) repository to start the deployment of the API documentation, ensuring it remains synced with development.
 
-Assuming deployment is successfully; the updated documentation is visible [**here**](https://naev.org/api).
+View the deployment status here: [![Build and Publish Website](https://github.com/naev/naev.github.io/actions/workflows/website_publish.yml/badge.svg)](https://github.com/naev/naev.github.io/actions/workflows/website_publish.yml) \
+If it is successful; the updated documentation is visible here: [**Naev Lua API**](https://naev.org/api).
 
 ## Build Artefacts and Build Health
 
-Build artefacts and any errors are available after workflow completion in the run overview. An example can be found [**here**](https://github.com/naev/naev/actions/runs/238765456)
+Build artefacts and any errors are available after workflow completion in the run overview (for up to 30 days). An example can be found [**here**](https://github.com/naev/naev/actions/runs/1537045444)
 
-CI build health is visible in the header of [Readme.md](https://github.com/naev/naev/blob/master/Readme.md) or right here: ![CI](https://github.com/naev/naev/workflows/CI/badge.svg)
+CI build health is visible in the header of [Readme.md](https://github.com/naev/naev/blob/master/Readme.md) or right here: \
+![CI](https://github.com/naev/naev/workflows/CI/badge.svg)
 
 # Continuous Deployment
 **This section is WIP**
