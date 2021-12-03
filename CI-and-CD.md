@@ -159,6 +159,9 @@ This job is responsible for test building Naev documentaiton using our [`naev-do
     * Runs `meson setup` configuring a meson build into the sub-directory of 'build', and disabling the naev executable from being built.
   * Meson Compile
     * Runs `meson compile` in the 'build' sub-directory, test-building Naev Documentation.
+  * Upload Compile Log
+    * If the 'Meson Compile' step fails, a build log will be uploaded to help diagnose issues. 
+    * This artefact is named `GITSHA-ldoc-log`
   * Trigger API Documentation Update
     * This step is triggered by a `push` trigger and will not run on a fork. It sends a `repository_dispatch` trigger to the [`naev/naev.github.io`](https://github.com/naev/naev.github.io/) repository to start the deployment of the API documentation, ensuring it remains synced with development.
 
