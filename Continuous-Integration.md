@@ -1,10 +1,3 @@
-Howdy!
-This page is WIP expect some changes
-
-If you're reading this, it's assumed you know partially know how Github Actions works (if not you can view the documentation [**here**](https://docs.github.com/en/actions/reference))
-
--- Jack ([ProjectSynchro](https://github.com/ProjectSynchro) on Github)
-
 # Continuous Integration
 ## Workflow and runners
 CI is handled in a single workflow located at [`.github/workflows/naev_ci.yml`](https://github.com/naev/naev/blob/main/.github/workflows/naev_ci.yml) and is triggered when a pull request is submitted, or a push has been made the the [`naev/naev`](https://github.com/naev/naev/) repository.
@@ -174,7 +167,3 @@ Build artefacts and any errors are available after workflow completion in the ru
 
 CI build health is visible in the header of [Readme.md](https://github.com/naev/naev/blob/master/Readme.md) or right here: \
 ![CI](https://github.com/naev/naev/workflows/CI/badge.svg)
-
-# Continuous Deployment
-**This section is WIP**
--- Jack ([ProjectSynchro](https://github.com/ProjectSynchro) on Github)
