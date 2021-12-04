@@ -48,11 +48,16 @@ Merge naev-website:upcoming to main and push. The website should update.
 1. Visit [the SteamWorks landing page](https://partner.steamgames.com/apps/landing/598530)
 2. Navigate to `Community & Moderation`, `Post/Manage Events & Announcements`, and clone/edit the last one.
    - You should be able to paste HTML from the website.
+3. Ensure you link the announcement with the current build that is being announced
+   - The `default` branch for pre-release announcements
+   - The `default` branch for stable release announcements.
 
 ### Itch announcements: 
 1. Visit [the itch.io devlog page](https://itch.io/dashboard/game/749525/devlog).
    - Can be done through the Itch client as well.
 2. Write a new post.
+3. Make sure the right files are attached to the devlog post
+   - This should be the release artefacts for Linux, macOS and Windows (and the soundtrack for stable releases.)
 
 # Rejoice
 It's time to celebrate with pineapple pizza, Naev's official party food.
