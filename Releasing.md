@@ -49,7 +49,7 @@ Merge naev-website:upcoming to main and push. The website should update.
 2. Navigate to `Community & Moderation`, `Post/Manage Events & Announcements`, and clone/edit the last one.
    - You should be able to paste HTML from the website.
 3. Ensure you link the announcement with the current build that is being announced
-   - The `default` branch for pre-release announcements
+   - The `beta` branch for pre-release announcements
    - The `default` branch for stable release announcements.
 
 ### Itch announcements: 
