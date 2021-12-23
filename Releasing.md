@@ -2,6 +2,7 @@
 * Ensure translations are up to date. (`meson compile naev-pot`, commit, push, let Weblate do its thing.)
 * Communication: have the CHANGELOG ready, have a blarg post staged in naev-website:upcoming.
 * Commit an update to meson.build which bumps the project version.
+* In case of a stable release, push an update to `org.naev.naev.metainfo.xml`.
 
 # Tagging
 
