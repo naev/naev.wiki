@@ -175,6 +175,12 @@ player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
 player.pilot():setInvincible(false) -- Makes you vulnerable again.
 ```
 
+<details> 
+  <summary>Potential end-game spoiler: </summary>
+   The game also contains a debug system where all outfits and ships are for sale. As of Naev 0.10-alpha, no legitimate method will get you there, but this command will: <pre>player.teleport("Zied")</pre>
+</details>
+
+
 For (much) more, see the full [Lua API][lua-api] documentation.
 
 ## Are there any mods?
