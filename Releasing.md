@@ -45,6 +45,11 @@ Merge naev-website:upcoming to main and push. The website should update.
    - Workflows aren't allowed to touch the default branch, so this step is manual.
 4. Update the previous version's app branch with the old release build.
 
+#### Update Steam Soundtrack
+1. Visit [the SteamWorks builds page](https://partner.steamgames.com/apps/landing/1411430).
+2. Update the default branch to the newly pushed build. 
+   - Workflows aren't allowed to touch the default branch, so this step is manual.
+
 ### Steam announcements:
 1. Visit [the SteamWorks landing page](https://partner.steamgames.com/apps/landing/598530)
 2. Navigate to `Community & Moderation`, `Post/Manage Events & Announcements`, and clone/edit the appropriate template in the `Drafts (hidden, unpublished)` section.
@@ -60,6 +65,9 @@ Merge naev-website:upcoming to main and push. The website should update.
 2. Write a new post.
 3. Make sure the right files are attached to the devlog post
    - This should be the release artefacts for Linux, macOS and Windows (and the soundtrack for stable releases.)
+
+### Discord announcements
+1. Send an announcement in the [#announcements](https://discord.com/channels/661743268505190400/780636444788129852) channel letting people know a new release is available.
 
 # Rejoice
 It's time to celebrate with pineapple pizza, Naev's official party food.
