@@ -18,6 +18,7 @@
 * [[Frontier Alliance]]
   * [[Frontier Liberation Front]]
 * [[Galactic Pirates]]
+* [[The Guilds]]
 * [[The Collective]]
 * [[Ships]]
 * [[Spoilers]]
