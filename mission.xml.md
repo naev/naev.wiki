@@ -95,7 +95,7 @@ The `<faction></faction>` element is an optional child of an `<avail></avail>` e
 
 ### Planet Tag
 
-The `<planet></planet>` element is an optional child of an `<avail>>/avail>` element. It allows the mission to appear on specific planets. To be valid, this element should contain text identical to the `name` attribute of an `<asset>` start tag in the folder [`dat/assets/`][]. In the XML snippet above, the element `<planet>Some Planet</planet>` means that the mission can appear on the planet with the name "`Some Planet`" defined in [`dat/assets/`][]. There can be multiple `<planet></planet>` elements in each `<avail></avail>` element.
+The `<planet></planet>` element is an optional child of an `<avail></avail>` element. It allows the mission to appear on specific planets. To be valid, this element should contain text identical to the `name` attribute of an `<asset>` start tag in the folder [`dat/assets/`][]. In the XML snippet above, the element `<planet>Some Planet</planet>` means that the mission can appear on the planet with the name "`Some Planet`" defined in [`dat/assets/`][]. There can be multiple `<planet></planet>` elements in each `<avail></avail>` element.
 
 
 [`dat/mission.xml`]: <https://github.com/naev/naev/blob/master/dat/mission.xml> "dat/mission.xml on GitHub"
