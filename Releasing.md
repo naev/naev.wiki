@@ -18,7 +18,7 @@ Watch the workflow run:
 ## If bad things happen
 
 ### To redo a release:
-1. Delete the created release on [the Github releases page](https://github.com/naev/naev/releases)
+1. Delete the created release on [the Github releases page](https://bit.ly/3irnUmM)
 2. Retag the release
      ```bash
      # Delete local tag (if you have it)
