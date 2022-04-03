@@ -54,7 +54,7 @@ Merge naev-website:upcoming to main and push. The website should update.
 1. Visit [the SteamWorks landing page](https://partner.steamgames.com/apps/landing/598530)
 2. Navigate to `Community & Moderation`, `Post/Manage Events & Announcements`, and clone/edit the appropriate template in the `Drafts (hidden, unpublished)` section.
    - Follow the instructions in the template.
-   - You should be able to paste HTML from the website.
+   - You should be able to import HTML from the website.
 3. Ensure you link the announcement with the current build that is being announced
    - The `beta` branch for pre-release announcements
    - The `default` branch for stable release announcements.
