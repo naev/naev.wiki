@@ -69,5 +69,12 @@ Merge naev-website:upcoming to main and push. The website should update.
 ### Discord announcements
 1. Send an announcement in the [#announcements](https://discord.com/channels/661743268505190400/780636444788129852) channel letting people know a new release is available.
 
+### Branching after major releases
+(FIXME: writing this down too long after last time we did this, may have forgotten a few things.)
+As soon as any post-release commits besides bug fixes gets pushed, "main" will no longer refer to the latest release series.
+This means it's time to push a named branch (such as "0.9.x") based off the released version, to be used for bug fixes.
+To ensure Weblate translation updates are backported when compatible, sign in and [create a new component](https://hosted.weblate.org/create/component/?project=832) named like "naev-0.9.x". Configure it like the closest sibling project, and it will properly associate with the new git branch and keep the translation branches as synced as possible.
+We'll eventually want to close the Weblate projects for branches we're done updating -- Weblate traffic can get pretty noisy when we double it, let alone triple it.
+
 # Rejoice
 It's time to celebrate with pineapple pizza, Naev's official party food.
