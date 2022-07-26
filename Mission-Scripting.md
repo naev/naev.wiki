@@ -211,7 +211,7 @@ The `require()` function should behave similarly to Lua's [`require`][lua-requir
 
 ### Making timer-based cutscenes
 
-When making events happen one after another, you're going to need timer hooks. Timer hooks trigger a certain number of milliseconds after they were created. The exact number of milliseconds to wait before running the hook is specified in the first call to [`hook.timer())`][hook-timer]. Since Lua doesn't have a sleep function, you are going to need to set the times for the hooks so that they will trigger in succession. A good way to make the sequence more manageable is by keeping a helper variable:
+When making events happen one after another, you're going to need timer hooks. Timer hooks trigger a certain number of seconds after they were created. The exact number of seconds to wait before running the hook is specified in the first call to [`hook.timer())`][hook-timer]. Since Lua doesn't have a sleep function, you are going to need to set the times for the hooks so that they will trigger in succession. A good way to make the sequence more manageable is by keeping a helper variable:
 
 ```lua
 -- "local" means the variable only exists within the current function
@@ -219,9 +219,9 @@ local delay = 0
 -- First argument is the delay, second argument is the function to call when the
 -- hook triggers, third argument is the argument to pass to the function
 hook.timer(delay, "playerControl", true)
-delay = delay + 2000 -- time between last timer and next timer
+delay = delay + 2 -- time between last timer and next timer
 hook.timer(delay, "zoomTo", joe)
-delay = delay + 4000 -- time between last timer and next timer
+delay = delay + 4 -- time between last timer and next timer
 hook.timer(delay, "showText", Jorscene[1]) 
 ```
 
@@ -235,7 +235,7 @@ Hooks are very useful, but they only allow you to pass a single argument to the 
 
 ```lua
 -- Pass a table with custom named indices
-hook.timer(1000, "my_function", {pilot = my_pilot, text = _("Hello!")})
+hook.timer(10, "my_function", {pilot = my_pilot, text = _("Hello!")})
 
 function my_function(args)
     p = args.pilot -- Get pilot from the table. In this example, this will be my_pilot.
