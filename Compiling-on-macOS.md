@@ -3,6 +3,7 @@ These instructions are for making a _personal_ build, compatible with the exact 
 Dependencies may be installed using [Homebrew](https://brew.sh):
 ```
 brew install freetype gettext glpk intltool libpng libvorbis luajit meson openal-soft physfs pkg-config sdl2_image suite-sparse
+python3 -m pip install pyyaml
 ```
 
 Meson needs an extra argument to find Homebrew's `openal-soft` package: `--pkg-config-path=/usr/local/opt/openal-soft/lib/pkgconfig`.
