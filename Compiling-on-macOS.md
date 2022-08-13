@@ -2,7 +2,7 @@ These instructions are for making a _personal_ build, compatible with the exact 
 
 Dependencies may be installed using [Homebrew](https://brew.sh):
 ```
-brew install freetype gettext glpk intltool libpng libvorbis luajit meson openal-soft physfs pkg-config sdl2_image suite-sparse
+brew install freetype gettext glpk intltool libpng libvorbis luajit meson openal-soft pcre2 physfs pkg-config sdl2_image suite-sparse
 python3 -m pip install pyyaml
 ```
 
