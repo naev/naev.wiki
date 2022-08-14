@@ -65,6 +65,8 @@ Then, install the dependencies:
 pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip openblas openal suitesparse glpk physfs cmake
 ```
 
+`pacman` might tell you that `openblas` and `blas` are in conflict, but the regular `blas` package doesn't work (as of 14-08-2022). Replace it.
+
 ## Fedora and Other RHEL-based Distributions
 First make sure you have the build tools installed:
 
