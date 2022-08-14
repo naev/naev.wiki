@@ -56,13 +56,13 @@ emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
 First make sure you have autotools and pkg-config installed:
 
 ```sh
-pacman -S --needed automake autoconf autoconf-archive pkg-config
+pacman -S --needed automake autoconf autoconf-archive pkg-config meson
 ```
 
 Then, install the dependencies:
 
 ```sh
-pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip
+pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip openblas openal suitesparse glpk physfs cmake
 ```
 
 ## Fedora and Other RHEL-based Distributions
