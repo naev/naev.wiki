@@ -102,7 +102,8 @@ These are all known launch options for Naev when run from the commandline:
 | Windows | %APPDATA%\naev\ |
 | macOS | ~/Library/Application Support/org.naev.Naev/ |
 | Linux | ~/.local/share/naev/ |
-| Portable | <install dir>/naev-data/ |
+| Portable | install dir/naev-data/ |
+
 Saves and screenshots can be found in the saves and screenshots directories, respectively.
 
 ## Where is conf.lua stored?
@@ -112,7 +113,7 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 | Windows | %APPDATA%\naev\conf.lua |
 | macOS | ~/Library/Preferences/org.naev.Naev/conf.lua |
 | Linux | ~/.config/naev/conf.lua |
-| Portable | <install dir>/naev-data/conf.lua |
+| Portable |install dir/naev-data/conf.lua |
 
 # Gameplay
 ## How do I save?
