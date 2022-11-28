@@ -21,6 +21,7 @@ To learn how to write missions for Naev's game engine, see the [[Mission Scripti
   - [The Drone Recovery](#the-drone-recovery)
   - [Bioweapon](#bioweapon)
   - [Runaway Assistant](#runaway-assistant)
+  - [Predatory Journal Predator](#predatory-journal-predator)
 - [FLF Mission Ideas](#flf-mission-ideas)
   - [Dirty Dirty Bomb](#dirty-dirty-bomb)
 - [Other](#other)
