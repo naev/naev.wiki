@@ -55,6 +55,10 @@ A Za'lek scientist hires you to disable and board progressively larger Soromid s
 
 A Za'lek scientist's assistant contacts you through the mission computer and asks you to transport some of their belongings offworld. Once in space it turns out the "assistant" is an artificial intelligence, and the belongings are the server hardware on which it runs. You are to smuggle the AI to Dvaered space, where nobody will look for it.
 
+### Predatory Journal Predator
+
+Player is asked to put a stop to predatory journals once and for all. Have to track down the Editor of the journals through many opaque companies. Could turn out to be a corrupt Za'lek and/or Black Lotus pirate who must be then stopped. Doing so would get rid of the predatory journal spam ads.
+
 ## FLF Mission Ideas
 
 ### Dirty Dirty Bomb
