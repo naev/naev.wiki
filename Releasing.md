@@ -1,5 +1,6 @@
 # Pre-work
 * Ensure translations are up to date. (`meson compile naev-pot`, commit, push, let Weblate do its thing.)
+* Ahead of a major release: log into [Weblate](https://hosted.weblate.org/projects/naev/), navigate to "Manage"/"Post Announcement" in the (lower) menu bar, and give the translators advance notice.
 * Communication: have the CHANGELOG ready, have a blarg post staged in naev-website:upcoming. Update content/downloads.md as well.
 * Make sure that the update (`dat/events/updater.lua`) triggers on the correct versions and update script as necessary.
 * Commit an update to meson.build which bumps the project version.
