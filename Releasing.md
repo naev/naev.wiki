@@ -78,7 +78,9 @@ So:
 * Push a branch based off the released version (e.g., `git checkout -b 0.10.x v0.10.0 && git push -u origin 0.10.x`).
 * Sign into Weblate and [https://hosted.weblate.org/projects/naev/#repository](Do a manual VC update).
 * [Create a new component](https://hosted.weblate.org/create/component/?project=832). Use the "Additional branch" tab to (e.g.) create "Naev-0.10.x" based on existing "Naev-0.9.x" using branch "0.10.x".
-* Check the messages from Weblate, but don't trust the progress indicator's self-refresh too much.
+* The operation takes a long time, and you may need to force-refresh the progress page. When the operation is done, it will show a checklist rather than a log.
+* From the new project's page, use the `Manage`>`Add-ons` menu option to add `Update LINGUAS file` and `Update PO files to match POT (msgmerge)`.
+* [Set up a Webhook](https://docs.weblate.org/en/latest/admin/continuous.html#github-setup) to notify Weblate of repo activity. This may be a privileged operation only bobbens can do.
 * Navigate to the previous release's project and, assuming it's time, use the `Manage`>`Removal` menu option to delete it.
 
 # Rejoice
