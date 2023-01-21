@@ -10,7 +10,7 @@ This is a short guide on how to set up a compiling environment on Windows, and u
 
 To build, install the following:
 ```bash
-pacman -S git meson tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-dlfcn mingw-w64-x86_64-freetype mingw-w64-x86_64-glpk mingw-w64-x86_64-libvorbis \
+pacman -S git tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-dlfcn mingw-w64-x86_64-freetype mingw-w64-x86_64-glpk mingw-w64-x86_64-libvorbis \
 mingw-w64-x86_64-libwebp mingw-w64-x86_64-libxml2 mingw-w64-x86_64-luajit mingw-w64-x86_64-mesa mingw-w64-x86_64-physfs \
 mingw-w64-x86_64-meson mingw-w64-x86_64-ninja mingw-w64-x86_64-nsis mingw-w64-x86_64-openal mingw-w64-x86_64-glpk \
 mingw-w64-x86_64-pkg-config mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-suitesparse mingw-w64-x86_64-python-yaml
@@ -63,7 +63,7 @@ where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
+/mingw64/bin/meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
@@ -74,7 +74,7 @@ You can choose any location for the build directory -- most usefully, outside th
 When ready, just `cd` into the `<build dir>` created on step 2, and run
 
 ```bash
-meson compile
+/mingw64/bin/meson compile
 ```
 
 If everything went without any errors, you should have a naev.exe in the current directory! However, it probably won't be able to find the DLL files it needs to start.
