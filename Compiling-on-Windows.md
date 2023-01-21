@@ -57,13 +57,13 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
+/mingw64/bin/meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
 ```
 where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-/mingw64/bin/meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
+meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
@@ -84,7 +84,7 @@ If everything went without any errors, you should have a naev.exe in the current
 On Windows, the `meson install` command packages everything (including the required DLL files) into an NSIS installer.
 
 ```bash
-meson install
+/mingw64/bin/meson install
 ```
 
 Running this installer is the easiest way get the compiled game to work without complaining about missing DLL files.
