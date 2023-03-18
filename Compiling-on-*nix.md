@@ -35,7 +35,7 @@ For compiling, you'll need the additional:
 
 ```sh
 apt-get install build-essential git meson libsdl2-dev libsdl2-image-dev \
-  libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
+  libgl1-mesa-dev libxml2-dev libfreetype-dev libpng-dev libopenal-dev \
   libvorbis-dev binutils-dev libwebp-dev libiberty-dev intltool python3-yaml \
   libfontconfig1-dev libphysfs-dev libopenblas-dev libsuitesparse-dev
 ```
