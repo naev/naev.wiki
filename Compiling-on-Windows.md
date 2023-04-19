@@ -1,6 +1,6 @@
 This is a short guide on how to set up a compiling environment on Windows, and using it to compile Naev.
 [Refer to a recent version of this page](https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42) for info about older workflows to be retired after Naev 0.8.0 (GNU Autotools builds, 32-bit builds).
-**Note:** The GNU Autotools build process can also support a cross-compile destined for Windows. Simply pass `--host=x86_64-w64-ucrt-mingw32` to `./configure` and proceed from there.
+**Note:** The GNU Autotools build process can also support a cross-compile destined for Windows. Simply pass `--host=x86_64-w64-mingw32` to `./configure` and proceed from there.
 
 ## Setting up your compiling environment
 ### Windows 
