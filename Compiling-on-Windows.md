@@ -1,26 +1,26 @@
 This is a short guide on how to set up a compiling environment on Windows, and using it to compile Naev.
 [Refer to a recent version of this page](https://github.com/naev/naev/wiki/Compiling-on-Windows/dbc2fc725678fb27ab3735ce5fee64e447521d42) for info about older workflows to be retired after Naev 0.8.0 (GNU Autotools builds, 32-bit builds).
-**Note:** The GNU Autotools build process can also support a cross-compile destined for Windows. Simply pass `--host=x86_64-w64-mingw32` to `./configure` and proceed from there.
+**Note:** The GNU Autotools build process can also support a cross-compile destined for Windows. Simply pass `--host=x86_64-w64-ucrt-mingw32` to `./configure` and proceed from there.
 
 ## Setting up your compiling environment
 ### Windows 
 * Go to the [MSYS2 download page](https://www.msys2.org/) and download the installer. Run this installer and install to the default location.
-* When the installation is complete; follow the instructions on the MSYS2 site, then start the mingw64 shell. You can do this via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory.
+* When the installation is complete; you can launch msys2 directly. You can also do this via the start menu, or by running `ucrt64.exe` in your MSYS2 installation directory.
 * When the command prompt comes up for the first time, you need to install the required packages to build Naev. Simply paste the following into your command prompt (via the right mouse button) and hit enter.
 
 To build, install the following:
 ```bash
-pacman -S git tar mingw-w64-x86_64-toolchain mingw-w64-x86_64-dlfcn mingw-w64-x86_64-freetype mingw-w64-x86_64-glpk mingw-w64-x86_64-libvorbis \
-mingw-w64-x86_64-libwebp mingw-w64-x86_64-libxml2 mingw-w64-x86_64-luajit mingw-w64-x86_64-mesa mingw-w64-x86_64-physfs \
-mingw-w64-x86_64-meson mingw-w64-x86_64-ninja mingw-w64-x86_64-nsis mingw-w64-x86_64-openal mingw-w64-x86_64-glpk \
-mingw-w64-x86_64-pkg-config mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-suitesparse mingw-w64-x86_64-python-yaml
+pacman -S git tar mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-dlfcn mingw-w64-ucrt-x86_64-freetype mingw-w64-ucrt-x86_64-glpk mingw-w64-ucrt-x86_64-libvorbis \
+mingw-w64-ucrt-x86_64-libwebp mingw-w64-ucrt-x86_64-enet mingw-w64-ucrt-x86_64-libxml2 mingw-w64-ucrt-x86_64-luajit mingw-w64-ucrt-x86_64-mesa mingw-w64-ucrt-x86_64-physfs \
+mingw-w64-ucrt-x86_64-meson mingw-w64-ucrt-x86_64-libunibreak mingw-w64-ucrt-x86_64-libbacktrace mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-nsis mingw-w64-ucrt-x86_64-openal mingw-w64-ucrt-x86_64-glpk \
+mingw-w64-ucrt-x86_64-pkg-config mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-suitesparse mingw-w64-ucrt-x86_64-python-yaml
 ```
 When asked to proceed with the installation, press y and hit enter.
 
 ### Linux
 Naev is gaining support for cross-compilation.
 The setup will depend on your distribution.
-For example, on Arch Linux, it's smart to use a system mingw-w64-suitesparse package, critical **not** to use a system mingw-w64-luajit package (as of 2020-11-09 they're all broken), expedient to use wine-x64 instead of a complete Wine installation, and reasonable to use a helper like [yay](https://github.com/Jguer/yay) to handle installing from the AUR.
+For example, on Arch Linux, it's smart to use a system mingw-w64-ucrt-suitesparse package, critical **not** to use a system mingw-w64-luajit package (as of 2020-11-09 they're all broken), expedient to use wine-x64 instead of a complete Wine installation, and reasonable to use a helper like [yay](https://github.com/Jguer/yay) to handle installing from the AUR.
 Thus, the setup could look like
 ```bash
 pacman -S git meson lib32-gcc-libs nsis python-pip
@@ -37,7 +37,7 @@ $EDITOR ~/.local/share/meson/cross/linux-mingw-w64-64bit.txt
 (and update it to match the installed paths, e.g. "sys_root = '/'".)
 
 ## Building
-Begin by starting either environment via the start menu, or by running `mingw64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
+Begin by starting either environment via the start menu, or by running `ucrt64.exe` in your MSYS2 installation directory. (On Linux, simply open a terminal.)
 
 ### Step 1:
 
@@ -57,7 +57,7 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-/mingw64/bin/meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
+meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
 ```
 where \<source dir\> is the full path to the directory created on step 1.
 
@@ -74,7 +74,7 @@ You can choose any location for the build directory -- most usefully, outside th
 When ready, just `cd` into the `<build dir>` created on step 2, and run
 
 ```bash
-/mingw64/bin/meson compile
+meson compile
 ```
 
 If everything went without any errors, you should have a naev.exe in the current directory! However, it probably won't be able to find the DLL files it needs to start.
@@ -84,7 +84,7 @@ If everything went without any errors, you should have a naev.exe in the current
 On Windows, the `meson install` command packages everything (including the required DLL files) into an NSIS installer.
 
 ```bash
-/mingw64/bin/meson install
+meson install
 ```
 
 Running this installer is the easiest way get the compiled game to work without complaining about missing DLL files.
