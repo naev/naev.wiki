@@ -22,28 +22,7 @@ As Naev is not digitally signed and notarized, or on the Mac App Store you will 
 
 Please refer to the following [Apple Support Article (HT202491)](https://support.apple.com/en-ca/HT202491) to allow you to run Naev.
 
-## I get an undefined symbol error! (Linux)
-
-The undefined symbol: ov_read_filter error is, unfortunately, fairly common on older installs. This error is caused by an antiquated version of libvorbis.
-
-The majority of older Linux distributions package outdated versions of libvorbis, including Ubuntu 9.10 and earlier, Debian Lenny, Fedora 11, Mandriva 2009.1 and Slackware 13, among others.
-
-Gentoo, Arch Linux, Debian Testing (Squeeze) as well as Ubuntu 10.04 Lucid Lynx and newer are known to package up-to-date versions.
-
-If your version of libvorbis is outdated, you can either manually upgrade your packages or use a statically-linked binary.
-
-If you're attempting to compile Naev and get this error, refer to [Compiling on *nix](https://github.com/naev/naev/wiki/Compiling-on-*nix).
-
 For more specific help installing Naev on your system, please ask your question on [Discord](https://discord.gg/nd2M5BR) or the [Steam Community](https://steamcommunity.com/app/598530/discussions/) discussions forum.
-
-## My news feed in the bar is messed up.
-
-This is caused by a change to the news feed ([#1178](https://github.com/naev/naev/pull/1178)). It only affects old saves. To fix it for your save, simply do the following:
-
-1. Open the console with F2.
-2. Type the following: `for i, a in ipairs( news.get() ) do a:rm() end`
-
-This will erase your entire news feed and allow it to be repopulated naturally (as if starting a new game).
 
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
@@ -156,9 +135,10 @@ fullscreen = 1
 To disable full screen mode, do the reverse.
 
 ## How do I get a Heavy Weapon / Heavy Combat Vessel License?
-These licenses are granted through missions. The former becomes purchasable after you complete the first scripted Empire Shipping mission, and the latter becomes purchasable once you complete the three scripted Empire Shipping missions and beat a special bounty mission, available through the bar.
+These licenses are mainly granted through missions. You can currently get them from doing missions for the Za'lek, Empire, or Dvaered. Furthermore, there is another way to get them, but we leave that up to the player to find.
 
-If you're having trouble finding the bounty mission despite having finished the Empire Shipping missions, you need a decent amount of combat experience (kills) to be able to start it.
+## Are there any mods / plugins?
+Yes, some are available at https://github.com/naev/naev-plugins . However, there is not yet an easy to use interface to add, remove, or search them.
 
 ## Are there any cheats?
 Not as such. However, the Lua console (accessible with F2) allows you to modify _many_ things, including adding credits, refuelling or adding outfits.
@@ -181,19 +161,11 @@ player.pilot():setInvincible(false) -- Makes you vulnerable again.
    The game also contains a debug system where all outfits and ships are for sale. As of Naev 0.10-alpha, no legitimate method will get you there, but this command will: <pre>player.teleport("Zied")</pre>
 </details>
 
-
 For (much) more, see the full [Lua API][lua-api] documentation.
-
-## Are there any mods?
-Currently no, however we accept contributions from everyone and actively encourage everyone to help out with Naev. In the long run we do plan to have some sort of mod system to allow much more flexibility, but at the moment if you want to add user content you have to modify the ndata or create a new ndata.
-
 
 # Development
 ## How can I translate Naev to my language?
 Naev uses Gettext for translation. The translation files are found in the `po` subdirectory.
-
-## I updated my git repo and the build fails with `error: ‘Shaders {aka struct Shaders_}’ has no member named ‘font_outline’`. What gives?
-The build system changed from Autotools (which builds in the source tree by default) to Meson (which builds out of tree). If possible, try using `make distclean` (or a `git clean` command, carefully) to remove existing build outputs. The specific files responsible for that build error are `src/shaders.gen.h` and `src/shaders.gen.c` (generated C sources), and deleting them will resolve this error.
 
 (NOTE: More to be written …)
 
