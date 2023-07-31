@@ -5,13 +5,12 @@
 * [[Bugs]]
 
 ### Lore
+Lore is being removed from the Wiki and moved into [docs/manual/lore/](https://github.com/naev/naev/tree/main/docs/manual/lore).
 
 * [[History]]
   * [[The Incident]]
 * [[The Empire]]
   * [[House Proteron]]
-  * [[House Za'lek]]
-  * [[House Dvaered]]
   * [[House Sirius]]
   * [[House Goddard]]
 * [[The Soromid]]
