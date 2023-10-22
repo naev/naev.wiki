@@ -1,16 +1,9 @@
 This is a page to track outfit graphics we're currently missing. Many of these are currently using placeholders.
 
-EDIT: Some of these are being removed in the rebalance PR, #1660, and have been crossed.
-
 See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit graphics that are currently only available as 256x256 images.
 
 * Accessories (https://github.com/naev/naev/tree/main/dat/outfits/accessory)
-  * Air Freshener
-  * Racing Tropyh
-  * Toy Drone
-  * Fuzzy Dice
   * Sandwich Holder
-  * Ugly Statue
   * Left Boot
   * Satellite Mockup
   * Vacuum Cleaner
