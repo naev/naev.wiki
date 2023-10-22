@@ -29,7 +29,18 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Spittle Tubuloid Cluster
 * Space Mine Layer (space graphics also needed)
 * Catalytic Energy Drill
-* 
+* Camouflage Burster
+* Squadron Synchronizer Module
+* Veil of Penelope
+* Executor Shield Aura
+* Bioship Pheromone Emitter
+* Daphnes Leap
+* Large/Medium/Small Flow Resonator
+* Large/Medium/Small Flow Amplifier
+* Large/Medium/Small Meditation Chamber
+* Port & Polish
+* Auxiliary Processing Unit I/II/III/IV
+* Microbond Plating
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
