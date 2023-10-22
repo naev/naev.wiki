@@ -2,6 +2,8 @@ This is a page to track outfit graphics we're currently missing. Many of these a
 
 To use `utils/check_outfit_store_gfx.py`, please run it after compiling Naev. It should automatically generate a `outfit_gfx.html` in the directory you ran it that you can open to visualize the state ouf outfits and their usage in Naev.
 
+Note that also many outfits are reusing graphics instead of having more fitting ones, so it is also possible to existing rework graphics that feel somewhat off.
+
 See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit graphics that are currently only available as 128x128 images and need upgrading to 256x256.
 
 * Accessories (https://github.com/naev/naev/tree/main/dat/outfits/accessory)
