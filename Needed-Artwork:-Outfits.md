@@ -1,4 +1,4 @@
-This is a page to track outfit graphics we're currently missing. Many of these are currently using placeholders.
+This is a page to track outfit graphics we're currently missing. Many of these are currently using placeholders. This page is generated manually from the output of `utils/check_outfit_store_gfx.py`.
 
 See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit graphics that are currently only available as 256x256 images.
 
