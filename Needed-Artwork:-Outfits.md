@@ -29,8 +29,6 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Spittle Tubuloid Cluster
 * Space Mine Layer (space graphics also needed)
 * Catalytic Energy Drill
-* Camouflage Burster
-* Squadron Synchronizer Module
 * Executor Shield Aura
 * Bioship Pheromone Emitter
 * Large/Medium/Small Flow Resonator
