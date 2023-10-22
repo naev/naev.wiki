@@ -31,10 +31,8 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Catalytic Energy Drill
 * Camouflage Burster
 * Squadron Synchronizer Module
-* Veil of Penelope
 * Executor Shield Aura
 * Bioship Pheromone Emitter
-* Daphnes Leap
 * Large/Medium/Small Flow Resonator
 * Large/Medium/Small Flow Amplifier
 * Large/Medium/Small Meditation Chamber
