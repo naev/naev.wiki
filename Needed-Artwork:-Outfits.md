@@ -39,6 +39,8 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Microbond Plating
 * Weakness Harmonizor AI
 * Shatterer Launcher
+* Unicorp Medium Afterburner
+* Valkyre Beam
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
