@@ -39,6 +39,7 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Port & Polish
 * Auxiliary Processing Unit I/II/III/IV
 * Microbond Plating
+* Weakness Harmonizor AI
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
