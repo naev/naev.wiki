@@ -11,26 +11,23 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
   * Goatee Marker
   * Key Chain
   * Pilot Doll
-  * Rackham Razor
+  * Cyborg Feather
 * Repeating Railgun (currently using "railgun", same as Railgun)
 * Heavy Ripper Cannon (currently using "ripper", same as Ripper Cannon)
 * Plasma Cluster Cannon (currently using "plasma2", same as Plasma Blaster MK2)
 * Turbolaser (currently using "laserturret2", same as Laser Turret MK2)
 * Heavy Laser (currently using "laserturret2", same as Laser Turret MK2)
-* Antimatter Lance (currently using "orion", same as Orion Lance)
 * Repeating Banshee Launcher (currently using "bansheelauncher", same as TeraCom Banshee Launcher)
-* Superfast Collider Launcher (currently using "macelauncher", same as TeraCom Mace Launcher)
 * Jump Scanner, Unicorp Jammer, and Pulse Scanner (currently using "jammer0", same as Unicorp Scrambler)
 * Milspec Scrambler (currently using "jammer1", same as Milspec Jammer)
 * Boarding Androids MK1/MK2 (currently using "cargo_pod", same as Cargo Pod)
-* Small/Medium/Large Shield Booster (currently using "shield", same as ZD-5 Guardian Unit)
+* Small/Medium/Large Shield Booster (currently using all using "shield")
 * Medium/Large Cargo Pod (currently using "cargo_pod", same as Cargo Pod)
 * Sirius Shaman Bay
 * Guardian Overseer System
 * Guardian Interception System
 * Spittle Tubuloid Cluster
 * Space Mine Layer (space graphics also needed)
-* Catalytic Energy Drill
 * Executor Shield Aura
 * Bioship Pheromone Emitter
 * Large/Medium/Small Flow Resonator
@@ -42,7 +39,7 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Weakness Harmonizor AI
 * Shatterer Launcher
 * Unicorp Medium Afterburner
-* Valkyre Beam
+* Valkyrie Beam
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
