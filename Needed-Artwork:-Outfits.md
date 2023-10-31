@@ -30,16 +30,14 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Space Mine Layer (space graphics also needed)
 * Executor Shield Aura
 * Bioship Pheromone Emitter
-* Large/Medium/Small Flow Resonator
-* Large/Medium/Small Flow Amplifier
-* Large/Medium/Small Meditation Chamber
+* Large/Medium Flow Resonator
+* Large/Medium Flow Amplifier
+* Large/Small Meditation Chamber
 * Port & Polish
-* Auxiliary Processing Unit I/II/III/IV
+* Auxiliary Processing Unit II/III/IV
 * Microbond Plating
 * Weakness Harmonizor AI
-* Shatterer Launcher
 * Unicorp Medium Afterburner
-* Valkyrie Beam
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
