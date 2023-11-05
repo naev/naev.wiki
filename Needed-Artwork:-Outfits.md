@@ -4,7 +4,7 @@ To use `utils/check_outfit_store_gfx.py`, please run it after compiling Naev. It
 
 Note that also many outfits are reusing graphics instead of having more fitting ones, so it is also possible to existing rework graphics that feel somewhat off.
 
-See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit graphics that are currently only available as 128x128 images and need upgrading to 256x256.
+See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit graphics that are currently only available as 128x128 images and need upgrading to 512x512.
 
 * Accessories (https://github.com/naev/naev/tree/main/dat/outfits/accessory)
   * Commemorative Stein
