@@ -39,6 +39,7 @@ See also https://github.com/naev/naev-artwork-production/issues/21 -- outfit gra
 * Weakness Harmonizor AI
 * Unicorp Medium Afterburner
 * Energy Harpoon Prototype (and in the future, a non-prototype version too)
+* Disruptor Artillery S1/S2/S3 + Disruptor Battery S2 (turret version of artillery S2)
 
 And here are some where whether or not we should do them is a bit subjective:
 * All licenses (currently all using "license")
