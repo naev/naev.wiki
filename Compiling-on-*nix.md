@@ -48,7 +48,8 @@ You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 
 ```sh
 emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
   dev-libs/libxml2 media-libs/freetype media-libs/libpng media-libs/openal\
-  media-libs/libvorbis sys-devel/binutils dev-libs/libzip
+  media-libs/libvorbis sys-devel/binutils dev-libs/libzip sci-libs/openblas\
+  sci-libs/suitesparse sci-mathematics/glpk
 ```
 
 ## Arch 
