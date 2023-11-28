@@ -28,7 +28,7 @@ Runtime dependencies for Naev can be installed with:
 
 ```sh
 apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libgl1-mesa-dri \
-  libxml2 libfreetype6 libpng-dev libopenal1 libvorbis0a libzip2 libphysfs1 libwebp6 libcholmod3 libcxsparse3 libopenblas-base
+  libxml2 libfreetype6 libpng-dev libopenal1 libvorbis0a libzip4 libphysfs1 libwebp7 libcholmod3 libcxsparse3 libopenblas-base
 ```
 
 For compiling, you'll need the additional:
