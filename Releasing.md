@@ -9,8 +9,8 @@
 # Tagging
 
 ```bash
-git tag v0.9.0-beta.1
-git push origin v0.9.0-beta.1
+git tag v0.X.0-beta.1
+git push origin v0.X.0-beta.1
 ```
 
 Watch the workflow run:
@@ -24,13 +24,13 @@ Watch the workflow run:
 2. Retag the release
      ```bash
      # Delete local tag (if you have it)
-     git tag -d v0.9.0-beta.1
+     git tag -d v0.X.0-beta.1
      # Push deletion
-     git push origin :refs/tags/v0.9.0-beta.1
+     git push origin :refs/tags/v0.X.0-beta.1
      # Retag locally
-     git tag v0.9.0-beta.1
+     git tag v0.X.0-beta.1
      # Push tag
-     git push origin v0.9.0-beta.1
+     git push origin v0.X.0-beta.1
      ```
 
 # Website
