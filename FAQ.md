@@ -90,7 +90,7 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 | OS | Path |
 | --- | --- |
 | Windows | %APPDATA%\naev\conf.lua |
-| macOS | ~/Library/Preferences/org.naev.Naev/conf.lua |
+| macOS | ~/Library/Containers/org.naev.Naev/Data/Library/Preferences/conf.lua |
 | Linux | ~/.config/naev/conf.lua |
 | Portable |install dir/naev-data/conf.lua |
 
