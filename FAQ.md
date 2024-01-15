@@ -79,7 +79,7 @@ These are all known launch options for Naev when run from the commandline:
 | OS |Path |
 | --- | --- |
 | Windows | %APPDATA%\naev\ |
-| macOS | ~/Library/Application Support/org.naev.Naev/ |
+| macOS | ~/Library/Containers/org.naev.Naev/Data/Library/Application Support/org.naev.Naev/ |
 | Linux | ~/.local/share/naev/ |
 | Portable | install dir/naev-data/ |
 
@@ -90,7 +90,7 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 | OS | Path |
 | --- | --- |
 | Windows | %APPDATA%\naev\conf.lua |
-| macOS | ~/Library/Containers/org.naev.Naev/Data/Library/Preferences/conf.lua |
+| macOS | ~/Library/Containers/org.naev.Naev/Data/Library/Preferences/org.naev.Naev/conf.lua |
 | Linux | ~/.config/naev/conf.lua |
 | Portable |install dir/naev-data/conf.lua |
 
