@@ -34,7 +34,7 @@ If you're running 0.6.0-beta2 or newer, Naev automatically stores logs when erro
 | OS | Path |
 | --- | --- |
 | Windows | %APPDATA%\naev\logs\ |
-| Mac OS X | ~/Library/Application Data/naev/logs/ |
+| Mac OS X | ~/Library/Application Data/naev/logs/ or ~/Library/Application Support/org.naev.Naev/logs |
 | Linux | ~/.local/share/naev/logs/ |
 
 Or, if you're running in portable mode, the logs directory will be in the same directory as everything else.
