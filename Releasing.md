@@ -41,11 +41,13 @@ Merge naev-website:upcoming to main and push. The website should update.
 ### Stable releases only: 
 
 1. Visit [the SteamWorks builds page](https://partner.steamgames.com/apps/builds/59853).
-2. Create a new app branch with the name of the previous version (e.g. '0.8.2').
+2. Create a new app branch if one does not exist, for the current patch series (e.g. '0.11.x').
    - Take note of the build number that is currently on the default branch. 
-3. Update the default branch to the newly pushed build. 
+3. Update the 'previous' branch with the current build on the default branch.
+   - If releasing a new version series (e.g. 0.12.0 from 0.11.x) make sure the previous version branch (e.g. 0.11.x) 
+     is set to the same build as the default branch, that branch will host the last patch for that version series.
+4. Update the default branch to the newly pushed build. 
    - Workflows aren't allowed to touch the default branch, so this step is manual.
-4. Update the previous version's app branch with the old release build.
 
 #### Update Steam Soundtrack
 1. Visit [the SteamWorks builds page](https://partner.steamgames.com/apps/landing/1411430).
