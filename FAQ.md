@@ -24,6 +24,14 @@ Please refer to the following [Apple Support Article (HT202491)](https://support
 
 For more specific help installing Naev on your system, please ask your question on [Discord](https://discord.gg/nd2M5BR) or the [Steam Community](https://steamcommunity.com/app/598530/discussions/) discussions forum.
 
+## I get an error message and can’t run Naev on Windows 7!
+
+Naev is built against the Universal C Runtime, and an non-updated Windows 7 or 8.1 system might be missing the runtime.
+
+Please refer to the following [Microsoft Support Article](https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c) to allow you to run Naev.
+
+For more specific help installing Naev on your system, please ask your question on [Discord](https://discord.gg/nd2M5BR) or the [Steam Community](https://steamcommunity.com/app/598530/discussions/) discussions forum.
+
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
 If you're running through Steam, It will be installed for you.
