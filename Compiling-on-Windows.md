@@ -13,7 +13,7 @@ To build, install the following:
 pacman -S git tar mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-dlfcn mingw-w64-ucrt-x86_64-freetype mingw-w64-ucrt-x86_64-glpk mingw-w64-ucrt-x86_64-libvorbis \
 mingw-w64-ucrt-x86_64-libwebp mingw-w64-ucrt-x86_64-enet mingw-w64-ucrt-x86_64-libxml2 mingw-w64-ucrt-x86_64-luajit mingw-w64-ucrt-x86_64-mesa mingw-w64-ucrt-x86_64-physfs \
 mingw-w64-ucrt-x86_64-meson mingw-w64-ucrt-x86_64-libunibreak mingw-w64-ucrt-x86_64-libbacktrace mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-nsis mingw-w64-ucrt-x86_64-openal mingw-w64-ucrt-x86_64-glpk \
-mingw-w64-ucrt-x86_64-pkg-config mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-suitesparse mingw-w64-ucrt-x86_64-python-yaml
+mingw-w64-ucrt-x86_64-pkg-config mingw-w64-ucrt-x86_64-SDL2 mingw-w64-ucrt-x86_64-SDL2_image mingw-w64-ucrt-x86_64-suitesparse mingw-w64-ucrt-x86_64-python-yaml mingw-w64-ucrt-x86_64-ca-certificates
 ```
 When asked to proceed with the installation, press y and hit enter.
 
