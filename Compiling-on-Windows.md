@@ -57,13 +57,13 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin
+meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin -Dinstaller=true
 ```
 where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt
+meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt -Dinstaller=true
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
@@ -82,6 +82,8 @@ If everything went without any errors, you should have a naev.exe in the current
 ### Building the release installer and zip:
 
 On Windows, the `meson install` command packages everything (including the required DLL files) into an NSIS installer.
+
+First we will want to reconfigure the 
 
 ```bash
 meson install
