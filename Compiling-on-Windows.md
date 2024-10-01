@@ -90,7 +90,7 @@ From the build directory run:
 meson configure -Dinstaller=true
 ```
 
-If you'd like a zip archive run:
+If you'd like a tar.xz archive run:
 ```bash
 meson configure -Drelease=true
 ```
