@@ -106,3 +106,9 @@ meson install
 Check the dist folder in your build directory for the tar.xz archive, or the NSIS installer.
 
 Running this installer is the easiest way get the compiled game to work without complaining about missing DLL files.
+
+## Running
+You can launch Naev without installing by running the following command from `<build dir>`
+```bash
+meson devenv python ./naev.py
+```
