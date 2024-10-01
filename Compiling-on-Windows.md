@@ -57,13 +57,13 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> . --prefix=<source dir>/extras/windows/installer --bindir=bin -Dndata_path=bin -Dinstaller=true
+meson setup <build dir> . --prefix=<full path to build dir>/windows --bindir=. -Dndata_path=.
 ```
 where \<source dir\> is the full path to the directory created on step 1.
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
-meson setup <build dir> . --prefix="$(pwd)"/extras/windows/installer --bindir=bin -Dndata_path=bin --cross-file linux-mingw-w64-64bit.txt -Dinstaller=true
+meson setup <build dir> . --prefix=<full path to build dir>/windows --bindir=. -Dndata_path=. --cross-file linux-mingw-w64-64bit.txt
 ```
 
 You can choose any location for the build directory -- most usefully, outside the source tree, for example "../build-naev".
@@ -81,12 +81,28 @@ If everything went without any errors, you should have a naev.exe in the current
 
 ### Building the release installer and zip:
 
-On Windows, the `meson install` command packages everything (including the required DLL files) into an NSIS installer.
+On Windows, the `meson install` command can package everything (including the required DLL files) into an NSIS installer or tar.xz archive.
 
-First we will want to reconfigure the 
+First we will want to reconfigure meson to build us an NSIS installer:
+
+From the build directory run:
+```bash
+meson configure -Dinstaller=true
+```
+
+If you'd like a zip archive run:
+```bash
+meson configure -Drelease=true
+```
+
+You can mix and match those two options if you'd like both to be generated.
+
+Then run:
 
 ```bash
 meson install
 ```
+
+Check the dist folder in your build directory for the tar.xz archive, or the NSIS installer.
 
 Running this installer is the easiest way get the compiled game to work without complaining about missing DLL files.
