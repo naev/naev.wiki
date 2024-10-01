@@ -59,7 +59,7 @@ If you're building on Windows, you should now run
 ```bash
 meson setup <build dir> . --prefix=<full path to build dir> --bindir=. -Dndata_path=.
 ```
-where \<build dir\> is the folder you'd like the build output to go. For example `./build-output`
+where \<build dir\> is the folder you'd like the build output to go. For example `./build-output`  
 \<build dir\> must be different than the \<source dir\>
 
 If cross-compiling on Linux, you'll need an extra argument:
