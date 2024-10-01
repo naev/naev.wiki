@@ -57,9 +57,9 @@ Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
 If you're building on Windows, you should now run
 
 ```bash
-meson setup <build dir> . --prefix=<full path to build dir>/windows --bindir=. -Dndata_path=.
+meson setup <build dir> . --prefix=<full path to build dir> --bindir=. -Dndata_path=.
 ```
-where \<source dir\> is the full path to the directory created on step 1.
+where \<build dir\> is the folder you'd like the build output to go. For example `./build-output`
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
