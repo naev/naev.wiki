@@ -44,13 +44,13 @@ Begin by starting either environment via the start menu, or by running `ucrt64.e
 Clone the git repo. You can do this by entering:
 
 ```bash
-git clone https://github.com/naev/naev.git <dir>
-cd <dir>
+git clone https://github.com/naev/naev.git <source dir>
+cd <source dir>
 git submodule init
 git submodule update
 git config submodule.recurse true
 ```
-Where \<dir\> is the name of the subdirectory to clone into (e.g., "naev").
+Where \<source dir\> is the name of the subdirectory to clone into (e.g., "naev").
 
 ### Step 2:
 
@@ -60,6 +60,7 @@ If you're building on Windows, you should now run
 meson setup <build dir> . --prefix=<full path to build dir> --bindir=. -Dndata_path=.
 ```
 where \<build dir\> is the folder you'd like the build output to go. For example `./build-output`
+\<build dir\> must be different than the \<source dir\>
 
 If cross-compiling on Linux, you'll need an extra argument:
 ```bash
