@@ -32,7 +32,7 @@ Lore is being removed from the Wiki and moved into [docs/manual/lore/](https://g
 
 * [[History of Naev]]
 * [[Campaign Structure]]
-* Compiling
+* [[Compiling]]
   * [[Compiling on *nix]]
   * [[Compiling on Windows]]
   * [[Compiling on macOS]]
