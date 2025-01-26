@@ -80,7 +80,7 @@ Then, install these build-time dependencies:
 ```sh
 sudo dnf install binutils-devel fontconfig-devel freetype-devel enet-devel glpk-devel libpng12-devel libxml2-devel \
   libvorbis-devel libwebp-devel libunibreak-devel luajit-devel openal-soft-devel openblas-devel physfs-devel \
-  python3-pyyaml SDL2-devel SDL2_image-devel suitesparse-devel libbacktrace-devel  
+  python3-pyyaml SDL2-devel SDL2_image-devel suitesparse-devel 
 ```
 If needed, you can install the following packages to allow for generation of documentation.
 ```sh
