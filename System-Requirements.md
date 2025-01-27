@@ -3,19 +3,19 @@ Naev has relatively modest requirements. There are also several in-game options 
 # System Requirements
 ## Minimum Hardware
 
-* Linux, FreeBSD, Mac OS X or Windows.
-* Pentium III class processor or equivalent.
+* Linux, BSD, Mac OS X or Windows.
+* Any 64-bit processor.
 * 512 MB of free RAM.
-* 350 MB of free disk space.
-* OpenGL 1.1 or later compatible video card.
+* 500 MB of free disk space.
+* OpenGL 3.3 or later compatible video card.
 
 ## Recommended Hardware
-* Linux, FreeBSD, Mac OS X or Windows.
-* Pentium IV class processor or equivalent.
-* 1 GB of free RAM.
+* Linux, BSD, Mac OS X or Windows.
+*  Any 64-bit processor.
+* 2 GB of free RAM.
 * 512 MB of video memory
-* 350 MB of free disk space.
-* ATI r3xx or equivalent.
+* 500 MB of free disk space.
+* OpenGL 4.0 or later compatible video card.
 
 # Dependencies
 
